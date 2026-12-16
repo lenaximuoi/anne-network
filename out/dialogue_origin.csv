@@ -1,0 +1,4 @@
+tier,edges,mean_dialogue_share,only_in_dialogue
+peripheral (min degree<=5),89,0.81,0.75
+middle (6-15),263,0.82,0.68
+core (>15),87,0.78,0.29

@@ -1,0 +1,75 @@
+id,name,gender,group,degree,strength,betweenness,eigenvector,mentions
+anne,Anne Shirley,F,Green Gables,62,1170,0.335,0.606,1193
+diana,Diana Barry,F,Barry family,47,566,0.111,0.353,413
+marilla,Marilla Cuthbert,F,Green Gables,45,857,0.136,0.55,859
+ruby,Ruby Gillis,F,School,42,260,0.073,0.11,84
+jane,Jane Andrews,F,School,35,229,0.041,0.11,91
+rachel,Rachel Lynde,F,Avonlea adults,33,312,0.048,0.223,219
+gilbert,Gilbert Blythe,M,School,30,187,0.027,0.114,124
+josie,Josie Pye,F,School,30,169,0.03,0.075,73
+matthew,Matthew Cuthbert,M,Green Gables,28,370,0.061,0.297,367
+charlie,Charlie Sloane,M,School,25,88,0.011,0.031,18
+mr_phillips,Mr. Phillips,M,School,25,109,0.01,0.057,45
+miss_stacy,Miss Stacy,F,School,23,131,0.009,0.071,63
+prissy,Prissy Andrews,F,School,20,57,0.004,0.025,18
+mrs_allan,Mrs. Allan,F,Church,17,118,0.003,0.08,64
+moody,Moody Spurgeon MacPherson,M,School,15,61,0.002,0.018,20
+gertie,Gertie Pye,F,School,15,26,0.004,0.011,8
+mr_allan,Mr. Allan,M,Church,15,36,0.001,0.018,11
+josephine,Josephine Barry,F,Barry family,15,57,0.001,0.039,52
+mr_bell,Mr. Bell (superintendent),M,Church,14,32,0.002,0.017,13
+mrs_barry,Mrs. Barry,F,Barry family,14,79,0.001,0.06,47
+mary_joe,Young Mary Joe,F,Barry family,14,25,0.002,0.01,8
+minnie_may,Minnie May Barry,F,Barry family,13,28,0.002,0.013,14
+minnie_andrews,Minnie Andrews,F,School,13,24,0.0,0.011,6
+mr_harmon_andrews,Harmon Andrews,M,Avonlea adults,12,14,0.003,0.006,4
+julia_bell,Julia Bell,F,School,12,20,0.001,0.008,8
+sophia_sloane,Sophia Sloane,F,School,12,14,0.001,0.005,2
+mrs_thomas,Mrs. Thomas,F,Before Avonlea,11,22,0.014,0.014,19
+tillie,Tillie Boulter,F,School,11,17,0.0,0.007,4
+carrie,Carrie Sloane,F,School,11,17,0.0,0.009,7
+mamie_wilson,Mamie Wilson,F,School,10,10,0.0,0.002,2
+sara_gillis,Sara Gillis,F,School,10,10,0.0,0.003,1
+lizzie_wright,Lizzie Wright,F,School,10,10,0.0,0.002,2
+sam_boulter,Sam Boulter,M,School,10,10,0.0,0.002,1
+mr_barry,Mr. Barry,M,Barry family,10,26,0.0,0.019,13
+minnie_macpherson,Minnie MacPherson,F,School,10,10,0.0,0.003,1
+ella_may,Ella May MacPherson,F,School,9,12,0.0,0.003,2
+mrs_hammond,Mrs. Hammond,F,Before Avonlea,8,12,0.007,0.004,11
+mrs_spencer,Mrs. Alexander Spencer,F,Before Avonlea,8,35,0.034,0.024,37
+bessie_wright,Bessie Wright,F,School,8,8,0.0,0.002,2
+jerry,Jerry Buote,M,Green Gables,7,13,0.001,0.009,8
+frank_stockley,Frank Stockley,M,Queen's,7,12,0.0,0.006,4
+stella,Stella Maynard,F,Queen's,7,10,0.002,0.004,5
+mr_bentley,Mr. Bentley,M,Church,6,10,0.0,0.007,3
+arty_gillis,Arty Gillis,M,School,6,6,0.0,0.003,2
+emily_clay,Emily Clay,F,School,5,6,0.0,0.003,2
+myrtle_bell,Myrtle Bell,F,Avonlea adults,5,5,0.0,0.002,1
+billy_andrews,Billy Andrews,M,School,5,12,0.0,0.008,6
+emily_gillis,Emily Gillis,F,School,5,5,0.0,0.002,1
+miss_rogerson,Miss Rogerson,F,Church,5,8,0.0,0.005,6
+mrs_blewett,Mrs. Peter Blewett,F,Before Avonlea,5,20,0.0,0.016,15
+ned_wright,Ned Wright,M,School,4,4,0.0,0.001,1
+rob_wright,Rob Wright,M,School,4,4,0.0,0.001,1
+mrs_chester_ross,Mrs. Chester Ross,F,Avonlea adults,4,4,0.0,0.003,5
+mrs_evans,Mrs. Evans,F,Avonlea adults,4,10,0.0,0.006,4
+william_blair,William Blair,M,Avonlea adults,4,5,0.0,0.004,5
+jimmy_glover,Jimmy Glover,M,School,4,4,0.0,0.001,2
+flora_jane,Flora Jane Spencer,F,Before Avonlea,4,7,0.0,0.004,4
+doctor_blair,Doctor Blair,M,Avonlea adults,4,4,0.0,0.002,1
+mary_alice_bell,Mary Alice Bell,F,School,3,3,0.0,0.001,1
+mr_hammond,Mr. Hammond,M,Before Avonlea,3,4,0.0,0.0,2
+alice_andrews,Alice Andrews,F,School,3,3,0.0,0.002,1
+alice_bell,Alice Bell,F,School,2,3,0.0,0.002,2
+tommy_sloane,Tommy Sloane,M,School,2,2,0.0,0.001,1
+bertha_shirley,Bertha Shirley,F,Before Avonlea,2,2,0.0,0.001,1
+john_sadler,John Sadler,M,Avonlea adults,2,3,0.0,0.003,2
+malcolm_andrews,Malcolm Andrews,M,School,2,2,0.0,0.001,2
+walter_shirley,Walter Shirley,M,Before Avonlea,2,2,0.0,0.001,2
+thomas_lynde,Thomas Lynde,M,Avonlea adults,2,2,0.0,0.001,1
+mrs_bell,Mrs. Bell (superintendent's wife),F,Church,2,2,0.0,0.001,1
+priscilla,Priscilla Grant,F,Queen's,2,2,0.0,0.001,1
+bertha_sampson,Bertha Sampson,F,School,1,1,0.0,0.001,1
+john_blythe,John Blythe,M,Avonlea adults,1,1,0.0,0.001,1
+miss_harris,Lucilla Harris,F,Avonlea adults,1,4,0.0,0.002,7
+robert_spencer,Robert Spencer,M,Before Avonlea,1,1,0.0,0.0,1

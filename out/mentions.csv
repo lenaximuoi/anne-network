@@ -1,0 +1,4031 @@
+chapter,para,id,alias
+1,0,rachel,Mrs. Rachel Lynde
+1,0,rachel,Mrs. Rachel Lynde
+1,0,rachel,Mrs. Rachel
+1,1,rachel,Mrs. Rachel Lynde
+1,1,rachel,Mrs. Rachel
+1,1,rachel,Mrs. Rachel
+1,2,thomas_lynde,Thomas Lynde
+1,2,rachel,Rachel Lynde
+1,2,matthew,Matthew Cuthbert
+1,2,rachel,Mrs. Rachel
+1,2,matthew,Matthew Cuthbert
+1,3,matthew,Matthew Cuthbert
+1,3,matthew,Matthew Cuthbert
+1,4,rachel,Mrs. Rachel
+1,4,matthew,Matthew
+1,4,matthew,Matthew
+1,4,rachel,Mrs. Rachel
+1,5,marilla,Marilla
+1,5,matthew,Matthew Cuthbert
+1,6,rachel,Mrs. Rachel
+1,6,matthew,Matthew Cuthbert
+1,6,rachel,Mrs. Rachel Lynde
+1,7,matthew,Matthew
+1,7,marilla,Marilla
+1,8,rachel,Mrs. Rachel
+1,8,rachel,Mrs. Rachel
+1,8,marilla,Marilla Cuthbert
+1,9,rachel,Mrs. Rachel
+1,9,marilla,Marilla Cuthbert
+1,10,rachel,Mrs. Rachel
+1,10,marilla,Marilla
+1,10,matthew,Matthew
+1,10,matthew,Matthew
+1,10,rachel,Mrs. Rachel
+1,11,rachel,Rachel
+1,11,marilla,Marilla
+1,12,marilla,Marilla Cuthbert
+1,12,rachel,Mrs. Rachel
+1,13,marilla,Marilla
+1,14,rachel,Mrs. Rachel
+1,14,matthew,Matthew
+1,15,marilla,Marilla
+1,15,rachel,Mrs. Rachel
+1,15,matthew,Matthew
+1,16,matthew,Matthew
+1,17,marilla,Marilla
+1,17,matthew,Matthew
+1,17,rachel,Mrs. Rachel
+1,17,marilla,Marilla
+1,17,rachel,Mrs. Rachel
+1,18,marilla,Marilla
+1,19,marilla,Marilla
+1,20,rachel,Mrs. Rachel
+1,20,marilla,Marilla
+1,20,matthew,Matthew Cuthbert
+1,23,marilla,Marilla
+1,23,mrs_spencer,Mrs. Alexander Spencer
+1,23,mrs_spencer,Mrs. Spencer
+1,23,matthew,Matthew
+1,23,matthew,Matthew
+1,23,matthew,Matthew
+1,23,mrs_spencer,Mrs. Spencer
+1,23,mrs_spencer,Mrs. Alexander Spencer
+1,23,matthew,Matthew
+1,23,mrs_spencer,Mrs. Spencer
+1,24,rachel,Mrs. Rachel
+1,25,marilla,Marilla
+1,25,marilla,Marilla
+1,25,marilla,Marilla
+1,26,marilla,Marilla
+1,27,rachel,Rachel
+1,27,matthew,Matthew
+1,27,matthew,Matthew
+1,28,rachel,Mrs. Rachel
+1,29,marilla,Marilla
+1,29,mrs_spencer,Mrs. Alexander Spencer
+1,30,rachel,Mrs. Rachel
+1,30,matthew,Matthew
+1,30,rachel,Mrs. Rachel
+1,30,marilla,Marilla
+1,30,rachel,Mrs. Rachel
+1,31,rachel,Mrs. Rachel
+1,31,matthew,Matthew
+1,31,marilla,Marilla
+1,31,matthew,Matthew
+1,31,marilla,Marilla
+1,32,rachel,Mrs. Rachel
+2,0,matthew,Matthew Cuthbert
+2,2,matthew,Matthew
+2,3,matthew,Matthew
+2,3,marilla,Marilla
+2,3,rachel,Mrs. Rachel
+2,4,matthew,Matthew
+2,5,matthew,Matthew
+2,7,matthew,Matthew
+2,7,mrs_spencer,Mrs. Alexander Spencer
+2,9,mrs_spencer,Mrs. Spencer
+2,10,matthew,Matthew
+2,10,marilla,Marilla
+2,12,matthew,Matthew
+2,12,matthew,Matthew
+2,13,matthew,Matthew
+2,15,matthew,Matthew Cuthbert
+2,16,matthew,Matthew
+2,17,matthew,Mr. Matthew Cuthbert
+2,18,matthew,Matthew
+2,18,marilla,Marilla
+2,20,mrs_spencer,Mrs. Spencer
+2,20,mrs_spencer,Mrs. Spencer
+2,21,matthew,Matthew
+2,24,matthew,Matthew
+2,25,mrs_spencer,Mrs. Spencer
+2,25,mrs_spencer,Mrs. Spencer
+2,26,matthew,Matthew
+2,28,matthew,Matthew
+2,31,matthew,Matthew
+2,32,mrs_spencer,Mrs. Spencer
+2,32,mrs_spencer,Mrs. Spencer
+2,32,mrs_spencer,Mrs. Spencer
+2,35,matthew,Matthew
+2,35,matthew,Matthew
+2,39,matthew,Matthew
+2,41,matthew,Matthew
+2,44,mrs_spencer,Mrs. Spencer
+2,44,matthew,Mr. Cuthbert
+2,44,matthew,Mr. Cuthbert
+2,44,matthew,Mr. Cuthbert
+2,45,mrs_spencer,Mrs. Spencer
+2,45,matthew,Matthew
+2,48,matthew,Matthew
+2,50,matthew,Mr. Cuthbert
+2,51,matthew,Matthew
+2,52,matthew,Mr. Cuthbert
+2,56,matthew,Matthew
+2,58,matthew,Matthew
+2,61,mr_barry,Mr. Barry
+2,62,mr_barry,Mr. Barry
+2,63,diana,Diana
+2,65,diana,Diana
+2,65,diana,Diana
+2,67,matthew,Matthew
+2,72,matthew,Matthew
+2,73,mrs_spencer,Mrs. Spencer
+2,75,matthew,Matthew
+2,75,marilla,Marilla
+2,75,rachel,Mrs. Rachel
+2,75,matthew,Matthew
+2,75,marilla,Marilla
+3,0,marilla,Marilla
+3,0,matthew,Matthew
+3,1,matthew,Matthew Cuthbert
+3,2,matthew,Matthew
+3,4,marilla,Marilla
+3,4,mrs_spencer,Mrs. Spencer
+3,6,marilla,Marilla
+3,9,marilla,Marilla
+3,9,matthew,Matthew
+3,9,marilla,Marilla
+3,12,marilla,Marilla
+3,19,anne,Anne Shirley
+3,19,anne,Anne
+3,20,marilla,Marilla
+3,20,anne,Anne
+3,21,anne,Anne
+3,21,anne,Anne
+3,21,anne,Anne
+3,22,marilla,Marilla
+3,23,anne,Anne
+3,24,anne,Anne
+3,24,mrs_spencer,Mrs. Spencer
+3,25,mrs_spencer,Mrs. Spencer
+3,25,matthew,Matthew
+3,26,marilla,Marilla
+3,26,matthew,Matthew
+3,27,matthew,Matthew
+3,27,marilla,Marilla
+3,28,mrs_spencer,Mrs. Spencer
+3,28,marilla,Marilla
+3,28,matthew,Matthew
+3,29,lily_jones,Lily Jones
+3,30,matthew,Matthew
+3,31,anne,Anne
+3,31,matthew,Matthew
+3,31,anne,Anne
+3,32,marilla,Marilla
+3,33,anne,Anne
+3,35,marilla,Marilla
+3,39,matthew,Matthew
+3,39,marilla,Marilla
+3,40,marilla,Marilla
+3,40,anne,Anne
+3,40,marilla,Marilla
+3,40,anne,Anne
+3,40,anne,Anne
+3,41,marilla,Marilla
+3,43,anne,Anne
+3,46,marilla,Marilla
+3,46,anne,Anne
+3,46,anne,Anne
+3,46,anne,Anne
+3,46,marilla,Marilla
+3,47,anne,Anne
+3,49,anne,Anne
+3,52,marilla,Marilla
+3,52,matthew,Matthew
+3,52,marilla,Marilla
+3,52,marilla,Marilla
+3,53,robert_spencer,Robert Spencer
+3,53,mrs_spencer,Mrs. Spencer
+3,54,matthew,Matthew
+3,56,marilla,Marilla
+3,57,matthew,Matthew Cuthbert
+3,58,marilla,Marilla
+3,58,matthew,Matthew
+3,59,matthew,Matthew
+3,61,matthew,Matthew
+3,62,matthew,Matthew Cuthbert
+3,63,matthew,Matthew
+3,65,matthew,Matthew
+3,66,marilla,Marilla
+3,67,marilla,Marilla
+3,67,matthew,Matthew
+3,68,matthew,Matthew
+3,68,marilla,Marilla
+4,0,anne,Anne
+4,3,anne,Anne
+4,7,anne,Anne
+4,8,marilla,Marilla
+4,10,marilla,Marilla
+4,11,anne,Anne
+4,13,marilla,Marilla
+4,15,marilla,Marilla
+4,16,anne,Anne
+4,16,marilla,Marilla
+4,17,marilla,Marilla
+4,18,marilla,Marilla
+4,19,anne,Anne
+4,19,marilla,Marilla
+4,19,matthew,Matthew
+4,20,anne,Anne
+4,20,marilla,Marilla
+4,21,matthew,Matthew
+4,21,marilla,Marilla
+4,21,matthew,Matthew
+4,22,anne,Anne
+4,23,marilla,Marilla
+4,25,matthew,Matthew
+4,26,anne,Anne
+4,27,marilla,Marilla
+4,27,mrs_spencer,Mrs. Spencer
+4,28,anne,Anne
+4,28,marilla,Marilla
+4,28,marilla,Marilla
+4,29,anne,Anne
+4,30,marilla,Marilla
+4,31,anne,Anne
+4,31,anne,Anne
+4,31,anne,Anne
+4,31,anne,Anne
+4,31,anne,Anne
+4,36,marilla,Marilla
+4,36,matthew,Matthew
+4,36,matthew,Matthew
+4,37,anne,Anne
+4,37,marilla,Marilla
+4,37,marilla,Marilla
+4,38,matthew,Matthew
+4,38,marilla,Marilla
+4,39,matthew,Matthew
+4,39,anne,Anne
+4,39,marilla,Marilla
+4,40,anne,Anne
+4,40,mrs_spencer,Mrs. Spencer
+4,41,matthew,Matthew
+4,41,marilla,Marilla
+4,42,matthew,Matthew
+4,42,marilla,Marilla
+4,42,anne,Anne
+4,42,matthew,Matthew
+4,43,jerry,Jerry Buote
+4,44,marilla,Marilla
+4,44,marilla,Marilla
+4,44,matthew,Matthew
+5,0,anne,Anne
+5,1,marilla,Marilla
+5,2,anne,Anne
+5,4,marilla,Marilla
+5,7,anne,Anne
+5,9,anne,Anne
+5,11,anne,Anne
+5,11,walter_shirley,Walter Shirley
+5,11,bertha_shirley,Bertha Shirley
+5,11,walter_shirley,Walter
+5,12,marilla,Marilla
+5,13,anne,Anne
+5,13,mrs_thomas,Mrs. Thomas
+5,13,mrs_thomas,Mrs. Thomas
+5,13,mrs_thomas,Mrs. Thomas
+5,13,mrs_thomas,Mrs. Thomas
+5,13,mrs_thomas,Mrs. Thomas
+5,14,mrs_thomas,Mrs. Thomas
+5,14,mrs_thomas,Mrs. Thomas
+5,14,mrs_thomas,Mrs. Thomas
+5,14,mrs_hammond,Mrs. Hammond
+5,14,mr_hammond,Mr. Hammond
+5,14,mrs_hammond,Mrs. Hammond
+5,14,mrs_hammond,Mrs. Hammond
+5,15,mrs_hammond,Mrs. Hammond
+5,15,mr_hammond,Mr. Hammond
+5,15,mrs_hammond,Mrs. Hammond
+5,15,mrs_spencer,Mrs. Spencer
+5,16,anne,Anne
+5,17,marilla,Marilla
+5,18,mrs_thomas,Mrs. Thomas
+5,19,mrs_thomas,Mrs. Thomas
+5,19,mrs_hammond,Mrs. Hammond
+5,19,marilla,Marilla
+5,19,anne,Anne
+5,20,anne,Anne
+5,21,marilla,Marilla
+5,21,anne,Anne
+5,21,marilla,Marilla
+5,21,marilla,Marilla
+5,21,anne,Anne
+5,21,marilla,Marilla
+5,21,matthew,Matthew
+5,22,marilla,Marilla
+5,24,anne,Anne
+5,26,anne,Anne
+6,0,mrs_spencer,Mrs. Spencer
+6,1,anne,Anne
+6,2,anne,Anne
+6,3,marilla,Marilla
+6,3,matthew,Matthew
+6,3,mrs_spencer,Mrs. Spencer
+6,3,matthew,Matthew
+6,4,marilla,Marilla Cuthbert
+6,4,mrs_spencer,Mrs. Spencer
+6,4,flora_jane,Flora Jane
+6,5,marilla,Miss Cuthbert
+6,5,flora_jane,Flora Jane
+6,6,mrs_spencer,Mrs. Spencer
+6,6,marilla,Miss Cuthbert
+6,7,marilla,Marilla
+6,8,mrs_spencer,Mrs. Spencer
+6,8,mrs_blewett,Mrs. Peter Blewett
+6,8,mrs_blewett,Mrs. Peter
+6,8,anne,Anne
+6,9,marilla,Marilla
+6,10,mrs_blewett,Mrs. Peter Blewett
+6,10,mrs_blewett,Mrs. Peter
+6,10,marilla,Marilla
+6,10,anne,Anne
+6,12,mrs_blewett,Mrs. Peter
+6,12,mrs_spencer,Mrs. Spencer
+6,12,marilla,Miss Cuthbert
+6,12,anne,Anne
+6,12,flora_jane,Flora Jane
+6,12,mrs_blewett,Mrs. Blewett
+6,12,mrs_blewett,Mrs. Blewett
+6,12,marilla,Miss Cuthbert
+6,12,flora_jane,Flora Jane
+6,13,mrs_spencer,Mrs. Spencer
+6,13,anne,Anne
+6,13,mrs_blewett,Mrs. Blewett
+6,13,mrs_spencer,Mrs. Spencer
+6,14,mrs_blewett,Mrs. Blewett
+6,14,marilla,Miss Cuthbert
+6,15,mrs_blewett,Mrs. Blewett
+6,15,anne,Anne
+6,17,anne,Anne Shirley
+6,18,marilla,Miss Cuthbert
+6,19,marilla,Marilla
+6,19,anne,Anne
+6,19,marilla,Marilla
+6,19,mrs_blewett,Mrs. Blewett
+6,20,matthew,Matthew
+6,20,matthew,Matthew
+6,20,matthew,Matthew
+6,20,mrs_blewett,Mrs. Blewett
+6,21,mrs_blewett,Mrs. Blewett
+6,22,marilla,Marilla
+6,22,anne,Anne
+6,22,mrs_spencer,Mrs. Spencer
+6,22,mrs_blewett,Mrs. Blewett
+6,22,marilla,Marilla
+6,23,marilla,Miss Cuthbert
+6,24,anne,Anne
+6,24,marilla,Marilla
+6,24,mrs_blewett,Mrs. Blewett
+6,25,anne,Anne
+6,26,marilla,Marilla
+6,26,anne,Anne
+6,28,anne,Anne
+6,29,matthew,Matthew
+6,29,marilla,Marilla
+6,29,anne,Anne
+6,29,anne,Anne
+6,29,mrs_spencer,Mrs. Spencer
+6,30,matthew,Matthew
+6,31,marilla,Marilla
+6,31,matthew,Matthew
+6,31,matthew,Matthew
+6,32,matthew,Matthew
+6,33,marilla,Marilla
+6,34,marilla,Marilla
+6,34,matthew,Matthew
+6,35,marilla,Marilla
+6,35,matthew,Matthew
+6,36,marilla,Marilla
+6,36,matthew,Matthew
+6,37,marilla,Marilla Cuthbert
+6,37,matthew,Matthew
+7,0,marilla,Marilla
+7,0,anne,Anne
+7,1,anne,Anne
+7,2,anne,Anne
+7,3,marilla,Marilla
+7,4,anne,Anne
+7,5,marilla,Marilla
+7,6,anne,Anne
+7,6,anne,Anne
+7,7,anne,Anne
+7,8,marilla,Marilla
+7,11,anne,Anne
+7,12,anne,Anne
+7,12,mrs_thomas,Mrs. Thomas
+7,13,marilla,Marilla
+7,13,anne,Anne
+7,14,anne,Anne
+7,15,anne,Anne
+7,16,marilla,Marilla
+7,17,anne,Anne
+7,17,marilla,Marilla
+7,19,marilla,Marilla
+7,19,anne,Anne
+7,20,anne,Anne
+7,21,anne,Anne
+7,21,marilla,Marilla
+7,22,anne,Anne Shirley
+7,24,marilla,Marilla
+7,24,anne,Anne
+7,24,anne,Anne
+7,26,marilla,Marilla
+7,27,anne,Anne
+7,28,marilla,Marilla
+7,28,matthew,Matthew
+7,29,matthew,Matthew Cuthbert
+8,0,marilla,Marilla
+8,0,anne,Anne
+8,0,anne,Anne
+8,1,anne,Anne
+8,1,marilla,Marilla
+8,2,marilla,Miss Cuthbert
+8,3,marilla,Marilla
+8,3,anne,Anne
+8,4,anne,Anne
+8,4,marilla,Marilla
+8,5,marilla,Marilla
+8,5,matthew,Matthew
+8,6,anne,Anne
+8,6,mrs_thomas,Mrs. Thomas
+8,7,marilla,Marilla
+8,8,anne,Anne
+8,8,marilla,Miss Cuthbert
+8,8,marilla,Aunt Marilla
+8,9,marilla,Marilla
+8,9,marilla,Miss Cuthbert
+8,10,marilla,Marilla
+8,10,anne,Anne
+8,11,marilla,Marilla
+8,11,marilla,Miss Cuthbert
+8,12,marilla,Aunt Marilla
+8,12,anne,Anne
+8,12,marilla,Aunt Marilla
+8,15,marilla,Marilla
+8,16,anne,Anne
+8,18,anne,Anne
+8,18,marilla,Marilla
+8,19,marilla,Marilla
+8,19,anne,Anne
+8,20,anne,Anne
+8,21,anne,Anne
+8,22,anne,Anne
+8,22,marilla,Marilla
+8,22,anne,Anne
+8,23,anne,Anne
+8,23,marilla,Marilla
+8,24,anne,Anne
+8,26,anne,Anne
+8,26,marilla,Marilla
+8,27,anne,Anne
+8,29,anne,Anne
+8,30,anne,Anne
+8,30,marilla,Marilla
+8,31,marilla,Marilla
+8,32,marilla,Marilla
+8,33,anne,Anne
+8,34,marilla,Marilla
+8,37,diana,Diana Barry
+8,37,mrs_barry,Mrs. Barry
+8,37,diana,Diana
+8,38,anne,Anne
+8,38,marilla,Marilla
+8,39,diana,Diana
+8,40,diana,Diana
+8,41,marilla,Marilla
+8,42,anne,Anne
+8,43,mrs_thomas,Mrs. Thomas
+8,43,mrs_thomas,Mrs. Thomas
+8,43,mrs_thomas,Mrs. Thomas
+8,43,mrs_hammond,Mrs. Hammond
+8,43,mrs_hammond,Mrs. Hammond
+8,44,marilla,Marilla
+8,44,mrs_barry,Mrs. Barry
+8,46,marilla,Marilla
+8,49,anne,Anne
+8,51,anne,Anne
+8,52,anne,Anne
+8,53,anne,Anne
+8,56,anne,Anne
+8,56,anne,Anne
+8,56,anne,Anne
+8,58,diana,Diana
+8,59,anne,Anne
+9,0,anne,Anne
+9,0,rachel,Mrs. Lynde
+9,0,rachel,Mrs. Rachel
+9,0,rachel,Mrs. Rachel
+9,0,matthew,Matthew
+9,0,marilla,Marilla
+9,1,anne,Anne
+9,3,anne,Anne
+9,4,anne,Anne
+9,4,matthew,Matthew
+9,4,marilla,Marilla
+9,4,matthew,Matthew
+9,4,marilla,Marilla
+9,4,anne,Anne
+9,5,anne,Anne
+9,5,rachel,Mrs. Rachel
+9,5,marilla,Marilla
+9,5,rachel,Mrs. Rachel
+9,6,matthew,Matthew
+9,7,marilla,Marilla
+9,8,rachel,Mrs. Rachel
+9,9,matthew,Matthew
+9,10,marilla,Marilla
+9,10,rachel,Mrs. Rachel
+9,11,marilla,Marilla
+9,12,marilla,Marilla
+9,12,anne,Anne
+9,13,anne,Anne
+9,14,rachel,Mrs. Rachel Lynde
+9,14,rachel,Mrs. Rachel
+9,14,marilla,Marilla
+9,15,anne,Anne
+9,15,rachel,Mrs. Rachel
+9,15,rachel,Mrs. Rachel
+9,17,anne,Anne
+9,17,marilla,Marilla
+9,18,anne,Anne
+9,18,rachel,Mrs. Rachel
+9,19,mrs_thomas,Mrs. Thomas
+9,21,rachel,Mrs. Rachel
+9,22,anne,Anne
+9,22,marilla,Marilla
+9,23,anne,Anne
+9,24,marilla,Marilla
+9,24,rachel,Mrs. Rachel
+9,25,marilla,Marilla
+9,26,rachel,Rachel
+9,27,marilla,Marilla Cuthbert
+9,27,rachel,Mrs. Rachel
+9,28,marilla,Marilla
+9,28,rachel,Rachel
+9,29,marilla,Marilla
+9,29,rachel,Mrs. Rachel
+9,30,marilla,Marilla
+9,30,marilla,Marilla
+9,31,rachel,Mrs. Rachel
+9,31,marilla,Marilla
+9,32,anne,Anne
+9,32,rachel,Mrs. Rachel Lynde
+9,32,marilla,Marilla
+9,32,anne,Anne
+9,32,rachel,Mrs. Rachel
+9,32,marilla,Marilla
+9,32,anne,Anne
+9,33,marilla,Marilla
+9,33,anne,Anne
+9,34,anne,Anne
+9,36,anne,Anne
+9,37,anne,Anne
+9,38,anne,Anne
+9,39,anne,Anne
+9,40,anne,Anne
+9,40,rachel,Mrs. Lynde
+9,40,rachel,Mrs. Lynde
+9,41,anne,Anne
+9,42,rachel,Mrs. Lynde
+9,42,anne,Anne
+9,43,anne,Anne
+9,44,marilla,Marilla
+9,44,marilla,Marilla
+9,45,rachel,Mrs. Lynde
+9,45,anne,Anne
+9,45,rachel,Rachel
+9,45,marilla,Marilla
+9,46,anne,Anne
+9,46,marilla,Marilla
+9,46,rachel,Mrs. Lynde
+9,47,marilla,Marilla
+9,47,rachel,Mrs. Lynde
+9,48,anne,Anne
+9,48,rachel,Mrs. Lynde
+9,49,marilla,Marilla
+9,50,anne,Anne
+9,50,marilla,Marilla
+9,50,anne,Anne
+9,50,rachel,Mrs. Rachel
+10,0,marilla,Marilla
+10,0,matthew,Matthew
+10,0,anne,Anne
+10,0,marilla,Marilla
+10,0,matthew,Matthew
+10,0,anne,Anne
+10,1,rachel,Rachel Lynde
+10,1,matthew,Matthew
+10,2,matthew,Matthew Cuthbert
+10,2,anne,Anne
+10,3,matthew,Matthew
+10,3,marilla,Marilla
+10,4,marilla,Marilla
+10,4,rachel,Mrs. Lynde
+10,4,matthew,Matthew
+10,5,anne,Anne
+10,5,marilla,Marilla
+10,5,matthew,Matthew
+10,5,anne,Anne
+10,6,marilla,Marilla
+10,6,matthew,Matthew
+10,6,matthew,Matthew
+10,6,marilla,Marilla
+10,8,anne,Anne
+10,8,matthew,Matthew
+10,9,anne,Anne
+10,9,anne,Anne
+10,10,anne,Anne
+10,12,anne,Anne
+10,13,matthew,Matthew
+10,13,marilla,Marilla
+10,14,anne,Anne
+10,14,marilla,Marilla
+10,14,anne,Anne
+10,15,rachel,Mrs. Lynde
+10,16,matthew,Matthew
+10,17,anne,Anne
+10,17,rachel,Mrs. Lynde
+10,19,anne,Anne
+10,19,marilla,Marilla
+10,20,anne,Anne
+10,20,marilla,Marilla
+10,21,anne,Anne
+10,22,matthew,Matthew
+10,22,marilla,Marilla
+10,22,marilla,Marilla
+10,22,marilla,Marilla
+10,24,rachel,Mrs. Lynde
+10,25,marilla,Marilla
+10,25,anne,Anne
+10,26,marilla,Marilla
+10,26,anne,Anne
+10,26,anne,Anne
+10,26,marilla,Marilla
+10,26,rachel,Mrs. Lynde
+10,27,anne,Anne
+10,28,rachel,Mrs. Lynde
+10,28,anne,Anne
+10,29,marilla,Marilla
+10,29,anne,Anne
+10,30,anne,Anne
+10,30,rachel,Mrs. Lynde
+10,30,anne,Anne
+10,30,rachel,Mrs. Rachel
+10,31,rachel,Mrs. Lynde
+10,31,matthew,Matthew
+10,31,marilla,Marilla
+10,31,rachel,Mrs. Lynde
+10,31,rachel,Mrs. Lynde
+10,32,anne,Anne
+10,33,marilla,Marilla
+10,33,rachel,Mrs. Lynde
+10,33,anne,Anne
+10,33,marilla,Marilla
+10,33,anne,Anne
+10,34,rachel,Mrs. Lynde
+10,34,anne,Anne
+10,36,rachel,Mrs. Lynde
+10,36,anne,Anne
+10,36,marilla,Marilla
+10,38,anne,Anne
+10,38,rachel,Mrs. Lynde
+10,39,marilla,Marilla
+10,39,matthew,Matthew
+10,39,marilla,Marilla
+10,40,marilla,Marilla
+10,40,anne,Anne
+10,42,marilla,Marilla
+10,42,marilla,Marilla
+10,42,anne,Anne
+10,43,anne,Anne
+10,44,anne,Anne
+10,45,anne,Anne
+10,46,anne,Anne
+10,47,marilla,Marilla
+10,48,anne,Anne
+10,48,rachel,Mrs. Lynde
+10,48,rachel,Mrs. Lynde
+10,49,anne,Anne
+10,49,marilla,Marilla
+10,49,anne,Anne
+10,50,anne,Anne
+10,50,anne,Anne
+10,50,marilla,Marilla
+10,51,marilla,Marilla
+10,52,marilla,Marilla
+10,53,anne,Anne
+10,54,anne,Anne
+10,54,rachel,Mrs. Lynde
+10,54,marilla,Marilla
+10,55,marilla,Marilla
+11,0,marilla,Marilla
+11,1,anne,Anne
+11,1,marilla,Marilla
+11,3,anne,Anne
+11,4,marilla,Marilla
+11,7,anne,Anne
+11,8,marilla,Marilla
+11,8,anne,Anne
+11,9,anne,Anne
+11,9,marilla,Marilla
+11,11,anne,Anne
+11,12,mr_bell,Mr. Bell
+11,12,marilla,Marilla
+11,13,anne,Anne
+11,14,marilla,Marilla
+11,15,marilla,Marilla
+11,15,anne,Anne
+11,16,rachel,Mrs. Lynde
+11,16,anne,Anne
+11,16,rachel,Mrs. Lynde
+11,17,anne,Anne
+11,17,anne,Anne
+11,17,anne,Anne
+11,17,anne,Anne
+11,17,anne,Anne
+11,18,anne,Anne
+11,18,anne,Anne
+11,18,rachel,Mrs. Lynde
+11,18,jerry,Jerry Buote
+11,18,anne,Anne
+11,18,miss_rogerson,Miss Rogerson
+11,19,miss_rogerson,Miss Rogerson
+11,19,anne,Anne
+11,19,anne,Anne
+11,19,marilla,Marilla
+11,20,miss_rogerson,Miss Rogerson
+11,20,anne,Anne
+11,21,marilla,Marilla
+11,21,anne,Anne
+11,21,anne,Anne
+11,21,marilla,Marilla
+11,23,anne,Anne Shirley
+11,23,marilla,Marilla
+11,24,anne,Anne
+11,25,rachel,Mrs. Lynde
+11,25,mr_bell,Mr. Bell
+11,26,mr_bell,Mr. Bell
+11,27,anne,Anne
+11,27,marilla,Marilla
+11,28,marilla,Marilla
+11,29,mr_bell,Mr. Bell
+11,29,miss_rogerson,Miss Rogerson
+11,31,miss_rogerson,Miss Rogerson
+11,33,miss_rogerson,Miss Rogerson
+11,33,rachel,Mrs. Lynde
+11,34,marilla,Marilla
+11,34,anne,Anne
+11,34,mr_bell,Mr. Bell
+12,0,marilla,Marilla
+12,0,rachel,Mrs. Lynde
+12,0,anne,Anne
+12,1,anne,Anne
+12,1,rachel,Mrs. Rachel
+12,2,anne,Anne
+12,4,anne,Anne
+12,5,marilla,Marilla
+12,6,anne,Anne
+12,6,rachel,Mrs. Rachel
+12,7,anne,Anne
+12,8,marilla,Marilla
+12,8,diana,Diana Barry
+12,8,mrs_barry,Mrs. Barry
+12,8,diana,Diana
+12,9,anne,Anne
+12,10,marilla,Marilla
+12,11,diana,Diana
+12,11,diana,Diana
+12,11,rachel,Mrs. Lynde
+12,12,anne,Anne
+12,13,marilla,Marilla
+12,14,mrs_barry,Mrs. Barry
+12,14,marilla,Marilla
+12,15,marilla,Marilla
+12,16,anne,Anne Shirley
+12,16,marilla,Marilla
+12,17,anne,Anne
+12,18,mrs_barry,Mrs. Barry
+12,20,anne,Anne
+12,20,marilla,Marilla
+12,20,marilla,Marilla
+12,21,diana,Diana
+12,22,diana,Diana
+12,22,mrs_barry,Mrs. Barry
+12,22,diana,Diana
+12,22,anne,Anne
+12,22,marilla,Marilla
+12,23,anne,Anne
+12,23,diana,Diana
+12,24,anne,Anne
+12,25,diana,Diana
+12,25,anne,Anne
+12,26,diana,Diana
+12,26,diana,Diana
+12,28,anne,Anne
+12,29,diana,Diana
+12,32,diana,Diana
+12,34,diana,Diana
+12,35,anne,Anne
+12,35,diana,Diana Barry
+12,36,diana,Diana
+12,37,anne,Anne
+12,38,marilla,Marilla
+12,38,anne,Anne
+12,38,diana,Diana
+12,39,diana,Diana
+12,39,marilla,Marilla
+12,40,anne,Anne
+12,40,marilla,Marilla
+12,40,marilla,Marilla
+12,40,diana,Diana
+12,40,diana,Diana
+12,40,diana,Diana
+12,40,diana,Diana
+12,40,diana,Diana
+12,40,diana,Diana
+12,40,diana,Diana
+12,41,diana,Diana
+12,41,marilla,Marilla
+12,41,anne,Anne
+12,42,anne,Anne
+12,42,matthew,Matthew
+12,42,anne,Anne
+12,42,marilla,Marilla
+12,44,marilla,Marilla
+12,44,matthew,Matthew
+12,45,anne,Anne
+12,45,marilla,Marilla
+12,45,diana,Diana
+12,46,marilla,Marilla
+12,46,anne,Anne
+12,46,matthew,Matthew
+12,46,matthew,Matthew Cuthbert
+13,0,anne,Anne
+13,0,marilla,Marilla
+13,0,diana,Diana
+13,0,matthew,Matthew
+13,0,anne,Anne Shirley
+13,1,anne,Anne
+13,2,marilla,Marilla
+13,2,mrs_bell,Mrs. Superintendent Bell
+13,2,rachel,Mrs. Rachel Lynde
+13,2,marilla,Marilla
+13,2,marilla,Marilla
+13,3,anne,Anne
+13,4,marilla,Marilla
+13,5,anne,Anne
+13,6,marilla,Marilla
+13,6,matthew,Matthew
+13,6,matthew,Matthew
+13,8,anne,Anne
+13,8,diana,Diana
+13,8,marilla,Marilla
+13,8,diana,Diana
+13,10,marilla,Marilla
+13,11,anne,Anne
+13,11,marilla,Marilla
+13,11,marilla,Marilla
+13,11,anne,Anne
+13,12,anne,Anne
+13,13,anne,Anne
+13,13,anne,Anne
+13,13,anne,Anne
+13,13,diana,Diana
+13,13,marilla,Marilla
+13,13,diana,Diana
+13,13,mr_barry,Mr. Barry
+13,13,marilla,Marilla
+13,13,diana,Diana
+13,13,diana,Diana
+13,13,marilla,Marilla
+13,13,diana,Diana
+13,13,diana,Diana
+13,13,matthew,Matthew
+13,13,diana,Diana
+13,13,marilla,Marilla
+13,13,marilla,Marilla
+13,13,diana,Diana
+13,13,diana,Diana
+13,14,anne,Anne
+13,14,marilla,Marilla
+13,15,anne,Anne
+13,15,marilla,Marilla
+13,16,anne,Anne
+13,16,marilla,Marilla
+13,17,marilla,Marilla
+13,18,anne,Anne
+13,18,marilla,Marilla
+13,19,marilla,Marilla
+13,19,anne,Anne
+13,19,rachel,Mrs. Lynde
+13,20,marilla,Marilla
+13,20,marilla,Marilla
+13,20,marilla,Marilla
+13,20,marilla,Marilla
+13,20,marilla,Marilla
+13,21,anne,Anne
+13,22,marilla,Marilla
+13,22,marilla,Marilla
+14,0,marilla,Marilla
+14,1,anne,Anne
+14,1,diana,Diana
+14,2,anne,Anne
+14,3,marilla,Marilla
+14,4,anne,Anne
+14,6,marilla,Marilla
+14,7,marilla,Marilla
+14,7,anne,Anne
+14,8,anne,Anne
+14,8,marilla,Marilla
+14,9,marilla,Marilla
+14,10,marilla,Marilla
+14,11,anne,Anne
+14,12,anne,Anne
+14,12,marilla,Marilla
+14,12,marilla,Marilla
+14,13,anne,Anne
+14,13,marilla,Marilla
+14,14,anne,Anne
+14,15,anne,Anne
+14,17,anne,Anne
+14,17,marilla,Marilla
+14,17,anne,Anne
+14,18,marilla,Marilla
+14,19,marilla,Marilla
+14,19,anne,Anne
+14,19,marilla,Marilla
+14,20,matthew,Matthew
+14,20,matthew,Matthew
+14,20,anne,Anne
+14,22,marilla,Marilla
+14,22,matthew,Matthew Cuthbert
+14,23,matthew,Matthew
+14,23,marilla,Marilla
+14,24,marilla,Marilla
+14,24,matthew,Matthew
+14,25,matthew,Matthew
+14,26,marilla,Marilla
+14,26,rachel,Mrs. Lynde
+14,26,anne,Anne
+14,26,marilla,Marilla
+14,27,anne,Anne
+14,28,marilla,Marilla
+14,28,anne,Anne
+14,29,anne,Anne
+14,30,marilla,Marilla
+14,30,anne,Anne
+14,31,marilla,Marilla
+14,32,anne,Anne
+14,32,anne,Anne
+14,32,marilla,Marilla
+14,33,marilla,Marilla
+14,34,marilla,Marilla
+14,34,anne,Anne
+14,35,anne,Anne
+14,35,marilla,Marilla
+14,35,diana,Diana
+14,35,marilla,Marilla
+14,36,marilla,Marilla
+14,37,anne,Anne
+14,38,anne,Anne
+14,38,marilla,Marilla
+14,39,anne,Anne Shirley
+14,40,anne,Anne
+14,40,marilla,Marilla
+14,40,marilla,Marilla
+14,40,marilla,Marilla
+14,41,marilla,Marilla
+14,41,anne,Anne
+14,42,anne,Anne
+14,43,anne,Anne
+14,43,marilla,Marilla
+14,44,marilla,Marilla
+14,44,rachel,Rachel
+14,45,marilla,Marilla
+14,45,marilla,Marilla
+14,46,anne,Anne
+14,47,anne,Anne
+14,48,marilla,Marilla
+14,48,anne,Anne
+14,48,marilla,Marilla
+14,49,marilla,Marilla
+14,49,matthew,Matthew
+14,49,anne,Anne
+14,50,marilla,Marilla
+14,50,anne,Anne
+14,51,matthew,Matthew Cuthbert
+14,52,matthew,Matthew
+14,52,marilla,Marilla
+14,53,marilla,Marilla
+14,54,matthew,Matthew
+14,54,jerry,Jerry Buote
+14,54,marilla,Marilla
+14,55,marilla,Marilla
+14,56,marilla,Marilla
+14,56,marilla,Marilla
+14,57,marilla,Marilla
+14,58,marilla,Marilla
+14,58,anne,Anne
+14,59,anne,Anne Shirley
+14,59,marilla,Marilla
+14,60,anne,Anne
+14,61,marilla,Marilla
+14,62,anne,Anne
+14,62,anne,Anne
+14,63,anne,Anne
+14,64,marilla,Marilla
+14,65,jerry,Jerry
+14,66,marilla,Marilla
+14,66,anne,Anne
+14,67,anne,Anne
+14,68,marilla,Marilla
+14,68,mary_alice_bell,Mary Alice Bell
+14,68,mr_harmon_andrews,Mr. Harmon Andrews
+14,68,jane,Jane Andrews
+14,68,marilla,Marilla
+14,69,marilla,Marilla
+14,69,matthew,Matthew
+14,70,anne,Anne
+15,0,anne,Anne
+15,1,diana,Diana
+15,3,anne,Anne
+15,3,diana,Diana
+15,3,anne,Anne
+15,3,diana,Diana
+15,4,anne,Anne
+15,5,marilla,Marilla
+15,5,diana,Diana
+15,6,anne,Anne
+15,6,diana,Diana
+15,6,anne,Anne
+15,6,anne,Anne
+15,6,marilla,Marilla
+15,6,diana,Diana
+15,6,marilla,Marilla
+15,6,diana,Diana
+15,6,diana,Diana
+15,6,marilla,Marilla
+15,7,anne,Anne
+15,7,anne,Anne
+15,7,diana,Diana
+15,9,marilla,Marilla
+15,9,anne,Anne
+15,9,anne,Anne
+15,10,marilla,Marilla
+15,10,anne,Anne
+15,11,prissy,Prissy Andrews
+15,11,prissy,Prissy
+15,11,tillie,Tillie Boulter
+15,11,ruby,Ruby Gillis
+15,11,prissy,Prissy
+15,11,ruby,Ruby Gillis
+15,12,anne,Anne Shirley
+15,12,marilla,Marilla
+15,13,anne,Anne
+15,13,diana,Diana
+15,13,diana,Diana
+15,13,diana,Diana
+15,13,mr_phillips,Mr. Phillips
+15,13,marilla,Marilla
+15,13,ruby,Ruby Gillis
+15,13,sophia_sloane,Sophia Sloane
+15,13,tillie,Tillie Boulter
+15,13,marilla,Marilla
+15,13,jane,Jane Andrews
+15,13,minnie_macpherson,Minnie MacPherson
+15,13,prissy,Prissy Andrews
+15,13,sara_gillis,Sara Gillis
+15,13,marilla,Marilla
+15,13,marilla,Marilla
+15,14,marilla,Marilla
+15,14,anne,Anne
+15,15,anne,Anne
+15,15,diana,Diana
+15,16,gilbert,Gilbert Blythe
+15,16,diana,Diana
+15,16,anne,Anne
+15,17,diana,Diana
+15,18,gilbert,Gilbert Blythe
+15,18,anne,Anne
+15,18,julia_bell,Julia Bell
+15,19,diana,Diana
+15,19,julia_bell,Julia Bell
+15,20,anne,Anne
+15,21,anne,Anne
+15,22,diana,Diana
+15,22,charlie,Charlie Sloane
+15,23,anne,Anne
+15,23,charlie,Charlie Sloane
+15,23,diana,Diana Barry
+15,24,gilbert,Gilbert
+15,24,diana,Diana
+15,24,gilbert,Gilbert
+15,24,gilbert,Gil
+15,24,anne,Anne
+15,25,anne,Anne
+15,25,josie,Josie Pye
+15,25,mr_phillips,Mr. Phillips
+15,25,prissy,Prissy Andrews
+15,26,diana,Diana
+15,26,gertie,Gertie Pye
+15,27,mr_phillips,Mr. Phillips
+15,27,prissy,Prissy Andrews
+15,27,diana,Diana
+15,27,anne,Anne
+15,28,gilbert,Gilbert Blythe
+15,28,anne,Anne
+15,29,anne,Anne
+15,29,gilbert,Gilbert Blythe
+15,29,ruby,Ruby Gillis
+15,29,ruby,Ruby Gillis
+15,29,mr_phillips,Mr. Phillips
+15,29,ruby,Ruby
+15,29,gilbert,Gilbert
+15,29,anne,Anne
+15,30,gilbert,Gilbert Blythe
+15,30,anne,Anne
+15,30,diana,Diana
+15,32,mr_phillips,Mr. Phillips
+15,32,prissy,Prissy Andrews
+15,32,gilbert,Gilbert Blythe
+15,32,anne,Anne Shirley
+15,32,anne,Anne
+15,32,gilbert,Gilbert Blythe
+15,33,gilbert,Gilbert Blythe
+15,34,gilbert,Gilbert
+15,34,anne,Anne
+15,36,anne,Anne
+15,37,gilbert,Gilbert
+15,39,anne,Anne
+15,39,gilbert,Gilbert
+15,40,diana,Diana
+15,40,ruby,Ruby Gillis
+15,40,tommy_sloane,Tommy Sloane
+15,41,mr_phillips,Mr. Phillips
+15,41,anne,Anne
+15,42,anne,Anne Shirley
+15,43,anne,Anne
+15,43,gilbert,Gilbert
+15,44,mr_phillips,Mr. Phillips
+15,45,mr_phillips,Mr. Phillips
+15,45,gilbert,Gilbert
+15,46,anne,Anne
+15,47,anne,Anne
+15,47,mr_phillips,Mr. Phillips
+15,49,anne,Anne
+15,49,diana,Diana
+15,49,charlie,Charlie Sloane
+15,49,josie,Josie Pye
+15,49,gilbert,Gilbert Blythe
+15,50,anne,Anne
+15,50,gilbert,Gilbert Blythe
+15,51,anne,Anne
+15,52,anne,Anne
+15,52,anne,Anne
+15,52,diana,Diana
+15,52,diana,Diana
+15,52,gilbert,Gilbert
+15,53,gilbert,Gilbert Blythe
+15,53,anne,Anne
+15,53,mr_phillips,Mr. Phillips
+15,53,diana,Diana
+15,54,diana,Diana
+15,54,anne,Anne
+15,55,gilbert,Gilbert
+15,56,anne,Anne
+15,56,gilbert,Gilbert Blythe
+15,56,diana,Diana
+15,58,mr_phillips,Mr. Phillips
+15,59,mr_phillips,Mr. Phillips
+15,60,jimmy_glover,Jimmy Glover
+15,61,anne,Anne
+15,61,anne,Anne
+15,61,mr_phillips,Mr. Phillips
+15,62,mr_phillips,Mr. Phillips
+15,62,anne,Anne
+15,63,anne,Anne Shirley
+15,63,gilbert,Gilbert Blythe
+15,64,diana,Diana
+15,64,anne,Anne
+15,64,anne,Anne
+15,65,anne,Anne
+15,65,mr_phillips,Mr. Phillips
+15,66,anne,Anne
+15,67,anne,Anne
+15,68,anne,Anne
+15,68,gilbert,Gilbert Blythe
+15,68,ruby,Ruby Gillis
+15,69,anne,Anne
+15,69,gilbert,Gilbert Blythe
+15,69,anne,Anne
+15,70,anne,Anne
+15,70,gilbert,Gilbert
+15,70,anne,Anne
+15,70,mr_phillips,Mr. Phillips
+15,70,anne,Anne
+15,70,anne,Anne
+15,70,mr_phillips,Mr. Phillips
+15,70,gilbert,Gilbert
+15,70,anne,Anne
+15,70,anne,Anne
+15,70,gilbert,Gilbert
+15,71,anne,Anne
+15,72,anne,Anne
+15,72,diana,Diana
+15,73,anne,Anne
+15,74,diana,Diana
+15,74,anne,Anne
+15,75,marilla,Marilla
+15,76,anne,Anne
+15,77,anne,Anne
+15,77,diana,Diana
+15,77,mr_phillips,Mr. Phillips
+15,77,gertie,Gertie Pye
+15,77,anne,Anne
+15,78,diana,Diana
+15,78,anne,Anne
+15,79,diana,Diana
+15,79,anne,Anne
+15,79,jane,Jane Andrews
+15,79,alice_andrews,Alice Andrews
+15,79,anne,Anne
+15,80,anne,Anne
+15,80,mr_phillips,Mr. Phillips
+15,80,marilla,Marilla
+15,81,marilla,Marilla
+15,82,anne,Anne
+15,82,marilla,Marilla
+15,82,marilla,Marilla
+15,84,anne,Anne
+15,84,marilla,Marilla
+15,85,marilla,Marilla
+15,85,anne,Anne
+15,86,rachel,Rachel
+15,86,anne,Anne
+15,86,mr_phillips,Mr. Phillips
+15,86,rachel,Rachel
+15,87,marilla,Marilla
+15,87,rachel,Mrs. Lynde
+15,89,rachel,Mrs. Rachel
+15,90,anne,Anne
+15,90,tillie,Tillie Boulter
+15,91,marilla,Marilla
+15,91,rachel,Rachel
+15,92,marilla,Marilla
+15,92,rachel,Mrs. Lynde
+15,92,rachel,Mrs. Lynde
+15,92,mr_phillips,Mr. Phillips
+15,92,anne,Anne
+15,92,tillie,Tillie Boulter
+15,92,anne,Anne
+15,92,anne,Anne
+15,93,marilla,Marilla
+15,94,marilla,Marilla
+15,94,mr_phillips,Mr. Phillips
+15,95,rachel,Mrs. Rachel
+15,96,marilla,Marilla
+15,96,rachel,Mrs. Rachel
+15,96,anne,Anne
+15,96,diana,Diana
+15,96,gilbert,Gilbert Blythe
+15,96,diana,Diana
+15,96,anne,Anne
+15,96,gilbert,Gilbert Blythe
+15,97,gilbert,Gilbert
+15,97,diana,Diana
+15,97,marilla,Marilla
+15,97,anne,Anne
+15,98,anne,Anne
+15,99,diana,Diana
+15,99,anne,Anne
+15,99,diana,Diana
+15,99,marilla,Marilla
+15,99,diana,Diana
+15,99,diana,Diana
+15,99,diana,Diana
+15,99,anne,Anne
+15,100,marilla,Marilla
+15,100,matthew,Matthew
+15,100,marilla,Marilla
+15,101,anne,Anne Shirley
+15,101,marilla,Marilla
+16,1,anne,Anne
+16,2,marilla,Marilla
+16,3,marilla,Marilla
+16,3,anne,Anne
+16,4,marilla,Marilla
+16,5,anne,Anne
+16,5,matthew,Matthew
+16,5,jerry,Jerry
+16,6,anne,Anne
+16,6,matthew,Matthew
+16,6,marilla,Marilla
+16,6,matthew,Matthew
+16,7,matthew,Matthew
+16,7,anne,Anne
+16,7,diana,Diana
+16,8,marilla,Marilla
+16,8,anne,Anne
+16,8,marilla,Marilla
+16,10,anne,Anne
+16,10,diana,Diana
+16,10,marilla,Marilla
+16,11,diana,Diana
+16,11,matthew,Matthew
+16,12,anne,Anne
+16,12,diana,Diana
+16,12,marilla,Marilla
+16,12,diana,Diana
+16,12,anne,Anne
+16,12,diana,Diana
+16,13,anne,Anne
+16,13,mrs_barry,Mrs. Barry
+16,14,matthew,Mr. Cuthbert
+16,14,diana,Diana
+16,14,mr_harmon_andrews,Mr. Harmon Andrews
+16,14,matthew,Matthew
+16,17,anne,Anne
+16,17,diana,Diana
+16,17,marilla,Marilla
+16,17,marilla,Marilla
+16,18,diana,Diana
+16,18,anne,Anne
+16,18,gertie,Gertie Pye
+16,18,gertie,Gertie
+16,18,diana,Diana
+16,18,ruby,Ruby Gillis
+16,18,mary_joe,Mary Joe
+16,18,charlie,Charlie Sloane
+16,18,sam_boulter,Sam Boulter
+16,18,mr_phillips,Mr. Phillips
+16,18,mr_phillips,Mr. Phillips
+16,18,mr_phillips,Mr. Phillips
+16,18,lizzie_wright,Lizzie Wright
+16,18,mamie_wilson,Mamie Wilson
+16,18,mamie_wilson,Mamie Wilson
+16,18,lizzie_wright,Lizzie Wright
+16,18,anne,Anne
+16,18,gilbert,Gilbert Blythe
+16,19,anne,Anne
+16,19,gilbert,Gilbert Blythe
+16,20,anne,Anne
+16,20,anne,Anne
+16,21,diana,Diana
+16,22,diana,Diana
+16,23,anne,Anne
+16,25,anne,Anne
+16,25,diana,Diana
+16,25,anne,Anne
+16,26,diana,Diana
+16,26,rachel,Mrs. Lynde
+16,27,marilla,Marilla
+16,27,rachel,Mrs. Lynde
+16,27,anne,Anne
+16,27,marilla,Marilla
+16,27,diana,Diana
+16,27,diana,Diana
+16,27,diana,Diana
+16,27,marilla,Marilla
+16,27,marilla,Marilla
+16,27,diana,Diana
+16,27,diana,Diana
+16,27,marilla,Marilla
+16,27,marilla,Marilla
+16,27,mrs_chester_ross,Mrs. Chester Ross
+16,27,mrs_chester_ross,Mrs. Chester Ross
+16,27,marilla,Marilla
+16,27,mrs_chester_ross,Mrs. Chester Ross
+16,27,marilla,Marilla
+16,27,diana,Diana
+16,27,marilla,Marilla
+16,27,diana,Diana
+16,27,mrs_chester_ross,Mrs. Chester Ross
+16,27,marilla,Marilla
+16,27,mrs_chester_ross,Mrs. Chester Ross
+16,27,marilla,Marilla
+16,27,diana,Diana
+16,28,diana,Diana
+16,30,anne,Anne
+16,31,diana,Diana
+16,32,anne,Anne
+16,33,diana,Diana
+16,33,anne,Anne
+16,34,diana,Diana
+16,35,diana,Diana
+16,36,anne,Anne
+16,36,diana,Diana
+16,36,matthew,Matthew
+16,36,jerry,Jerry
+16,37,anne,Anne
+16,37,marilla,Marilla
+16,37,rachel,Mrs. Lynde
+16,37,anne,Anne
+16,38,anne,Anne
+16,38,marilla,Marilla
+16,38,rachel,Mrs. Lynde
+16,39,anne,Anne
+16,40,anne,Anne Shirley
+16,41,anne,Anne
+16,42,rachel,Mrs. Lynde
+16,42,mrs_barry,Mrs. Barry
+16,42,mrs_barry,Mrs. Barry
+16,42,diana,Diana
+16,42,diana,Diana
+16,42,marilla,Marilla
+16,43,marilla,Marilla
+16,44,diana,Diana
+16,44,anne,Anne
+16,44,mrs_barry,Mrs. Barry
+16,45,anne,Anne
+16,45,marilla,Marilla
+16,45,diana,Diana
+16,45,mrs_thomas,Mrs. Thomas
+16,46,marilla,Marilla
+16,46,mrs_barry,Mrs. Barry
+16,46,marilla,Marilla
+16,46,anne,Anne
+16,48,anne,Anne
+16,48,diana,Diana
+16,49,anne,Anne
+16,49,diana,Diana
+16,49,mrs_barry,Mrs. Barry
+16,49,rachel,Mrs. Lynde
+16,49,mrs_barry,Mrs. Barry
+16,50,diana,Diana
+16,50,marilla,Marilla
+16,51,anne,Anne
+16,51,marilla,Marilla
+16,51,diana,Diana
+16,51,marilla,Marilla
+16,52,anne,Anne
+16,52,mrs_barry,Mrs. Barry
+16,53,diana,Diana
+16,53,anne,Anne
+16,53,marilla,Marilla
+16,54,marilla,Marilla
+16,54,anne,Anne
+16,55,marilla,Marilla
+16,55,anne,Anne
+16,56,marilla,Marilla
+16,56,mrs_barry,Mrs. Barry
+16,57,mrs_barry,Mrs. Barry
+16,57,marilla,Marilla
+16,58,marilla,Marilla
+16,58,anne,Anne
+16,58,mrs_barry,Mrs. Barry
+16,59,mrs_barry,Mrs. Barry
+16,59,anne,Anne
+16,59,diana,Diana
+16,61,anne,Anne
+16,62,mrs_barry,Mrs. Barry
+16,62,diana,Diana
+16,62,diana,Diana
+16,63,rachel,Mrs. Lynde
+16,63,mrs_barry,Mrs. Barry
+16,63,anne,Anne
+16,64,diana,Diana
+16,65,anne,Anne
+16,66,diana,Diana
+16,67,diana,Diana
+16,67,mrs_barry,Mrs. Barry
+16,68,anne,Anne
+16,69,marilla,Marilla
+16,69,mrs_barry,Mrs. Barry
+16,69,marilla,Marilla
+16,69,marilla,Marilla
+16,69,mrs_barry,Mrs. Barry
+16,70,anne,Anne
+16,70,marilla,Marilla
+16,70,matthew,Matthew
+16,70,anne,Anne
+16,71,anne,Anne
+17,0,anne,Anne
+17,0,diana,Diana
+17,0,anne,Anne
+17,0,diana,Diana
+17,2,diana,Diana
+17,3,anne,Anne
+17,4,anne,Anne
+17,4,diana,Diana
+17,5,diana,Diana
+17,6,diana,Diana
+17,6,anne,Anne
+17,8,anne,Anne
+17,8,diana,Diana
+17,8,diana,Diana
+17,9,anne,Anne
+17,9,diana,Diana
+17,10,diana,Diana
+17,10,anne,Anne
+17,10,diana,Diana
+17,11,diana,Diana
+17,11,anne,Anne
+17,12,anne,Anne
+17,12,diana,Diana
+17,13,anne,Anne
+17,13,diana,Diana
+17,14,marilla,Marilla
+17,14,diana,Diana
+17,14,diana,Diana
+17,14,mrs_barry,Mrs. Barry
+17,14,diana,Diana
+17,15,anne,Anne
+17,15,marilla,Marilla
+17,16,anne,Anne
+17,16,marilla,Marilla
+17,18,marilla,Marilla
+17,19,anne,Anne
+17,19,mr_phillips,Mr. Phillips
+17,19,minnie_andrews,Minnie Andrews
+17,20,anne,Anne
+17,20,ruby,Ruby Gillis
+17,20,ella_may,Ella May Macpherson
+17,20,sophia_sloane,Sophia Sloane
+17,20,julia_bell,Julia Bell
+17,21,anne,Anne
+17,23,anne,Anne
+17,23,marilla,Marilla
+17,24,anne,Anne
+17,24,mr_phillips,Mr. Phillips
+17,24,minnie_andrews,Minnie Andrews
+17,24,anne,Anne
+17,24,anne,Anne
+17,24,charlie,Charlie Sloane
+17,24,anne,Anne
+17,24,mr_phillips,Mr. Phillips
+17,27,diana,Diana Barry
+17,27,gertie,Gertie Pye
+17,27,anne,Anne
+17,28,diana,Diana
+17,28,marilla,Marilla
+17,28,anne,Anne
+17,29,anne,Anne
+17,29,gertie,Gertie Pye
+17,31,diana,Diana Barry
+17,32,anne,Anne
+17,33,diana,Diana
+17,34,minnie_andrews,Minnie Andrews
+17,34,diana,Diana
+17,35,anne,Anne
+17,36,marilla,Marilla
+17,36,anne,Anne
+17,36,anne,Anne
+17,36,minnie_andrews,Minnie Andrews
+17,36,mr_phillips,Mr. Phillips
+17,36,gilbert,Gilbert Blythe
+17,36,gilbert,Gilbert
+17,36,anne,Anne
+17,36,gilbert,Gilbert
+17,36,anne,Anne
+17,36,gilbert,Gilbert
+17,36,anne,Anne
+17,36,gilbert,Gilbert
+17,36,anne,Anne
+17,36,anne,Anne
+17,36,gilbert,Gilbert
+17,36,gilbert,Gilbert
+17,36,anne,Anne
+17,36,gilbert,Gilbert
+17,37,mr_phillips,Mr. Phillips
+17,37,anne,Anne
+17,37,anne,Anne
+17,37,gilbert,Gilbert
+17,37,anne,Anne
+17,38,marilla,Marilla
+17,38,mr_phillips,Mr. Phillips
+17,38,gilbert,Gil
+17,38,marilla,Marilla
+17,38,diana,Diana
+17,38,diana,Diana
+17,38,marilla,Marilla
+18,0,anne,Anne Shirley
+18,1,rachel,Mrs. Rachel Lynde
+18,1,rachel,Mrs. Rachel Lynde
+18,1,marilla,Marilla Cuthbert
+18,1,marilla,Marilla
+18,1,anne,Anne
+18,1,matthew,Matthew
+18,2,marilla,Marilla
+18,2,rachel,Mrs. Rachel
+18,2,anne,Anne
+18,2,matthew,Matthew
+18,2,matthew,Matthew
+18,2,anne,Anne
+18,2,jane,Jane Andrews
+18,2,jane,Jane
+18,2,anne,Anne
+18,2,gilbert,Gilbert Blythe
+18,2,anne,Anne
+18,3,matthew,Matthew
+18,4,matthew,Matthew
+18,5,anne,Anne
+18,5,matthew,Matthew
+18,6,matthew,Matthew
+18,6,mr_phillips,Mr. Phillips
+18,7,matthew,Matthew
+18,7,anne,Anne
+18,8,anne,Anne
+18,8,marilla,Marilla
+18,8,rachel,Mrs. Lynde
+18,8,rachel,Mrs. Lynde
+18,8,matthew,Matthew
+18,9,matthew,Matthew
+18,9,matthew,Matthew
+18,10,anne,Anne
+18,10,gilbert,Gil
+18,10,mr_phillips,Mr. Phillips
+18,10,prissy,Prissy Andrews
+18,10,ruby,Ruby Gillis
+18,10,matthew,Matthew
+18,11,matthew,Matthew
+18,12,matthew,Matthew
+18,13,matthew,Matthew
+18,14,anne,Anne
+18,15,matthew,Matthew
+18,15,ruby,Ruby Gillis
+18,15,ruby,Ruby Gillis
+18,15,rachel,Mrs. Lynde
+18,15,mr_phillips,Mr. Phillips
+18,15,prissy,Prissy Andrews
+18,15,prissy,Prissy
+18,15,matthew,Matthew
+18,16,matthew,Matthew
+18,17,jane,Jane
+18,17,matthew,Matthew
+18,17,jane,Jane
+18,17,matthew,Matthew
+18,17,matthew,Matthew
+18,18,matthew,Matthew
+18,18,anne,Anne
+18,19,anne,Anne
+18,19,diana,Diana Barry
+18,19,anne,Anne
+18,19,marilla,Marilla
+18,20,diana,Diana
+18,20,anne,Anne
+18,21,anne,Anne
+18,21,diana,Diana
+18,21,minnie_may,Minnie May
+18,21,mary_joe,Young Mary Joe
+18,21,minnie_may,Minnie May
+18,21,mary_joe,Young Mary Joe
+18,21,anne,Anne
+18,22,matthew,Matthew
+18,22,diana,Diana
+18,23,anne,Anne
+18,23,matthew,Matthew
+18,24,diana,Diana
+18,24,doctor_blair,Doctor Blair
+18,24,mary_joe,Young Mary Joe
+18,24,rachel,Mrs. Lynde
+18,24,anne,Anne
+18,25,anne,Anne
+18,25,mrs_hammond,Mrs. Hammond
+18,26,anne,Anne
+18,26,minnie_may,Minnie May
+18,27,anne,Anne
+18,28,minnie_may,Minnie May
+18,28,mary_joe,Young Mary Joe
+18,28,mrs_barry,Mrs. Barry
+18,29,anne,Anne
+18,30,minnie_may,Minnie May
+18,30,diana,Diana
+18,30,mary_joe,Mary Joe
+18,30,minnie_may,Minnie May
+18,30,diana,Diana
+18,31,minnie_may,Minnie May
+18,31,anne,Anne
+18,31,minnie_may,Minnie May
+18,31,mary_joe,Young Mary Joe
+18,32,matthew,Matthew
+18,32,minnie_may,Minnie May
+18,33,anne,Anne
+18,33,diana,Diana
+18,33,mary_joe,Young Mary Joe
+18,34,anne,Anne
+18,34,mrs_barry,Mrs. Barry
+18,36,anne,Anne
+18,36,matthew,Matthew
+18,37,matthew,Matthew
+18,37,mrs_hammond,Mrs. Hammond
+18,37,minnie_may,Minnie May
+18,37,mrs_hammond,Mrs. Hammond
+18,37,matthew,Matthew
+18,37,gilbert,Gil
+18,38,matthew,Matthew
+18,38,anne,Anne
+18,39,anne,Anne
+18,39,marilla,Marilla
+18,40,anne,Anne
+18,40,marilla,Marilla
+18,41,marilla,Marilla
+18,41,rachel,Rachel Lynde
+18,41,anne,Anne
+18,41,matthew,Matthew
+18,42,marilla,Marilla
+18,42,anne,Anne
+18,42,anne,Anne
+18,42,anne,Anne
+18,42,marilla,Marilla
+18,43,mrs_barry,Mrs. Barry
+18,43,anne,Anne
+18,43,minnie_may,Minnie May
+18,43,diana,Diana
+18,43,diana,Diana
+18,43,diana,Diana
+18,43,anne,Anne Shirley
+18,44,anne,Anne
+18,45,marilla,Marilla
+18,46,marilla,Marilla
+18,46,anne,Anne Shirley
+18,47,anne,Anne
+18,47,anne,Anne
+18,48,marilla,Marilla
+18,48,mrs_barry,Mrs. Barry
+18,48,marilla,Marilla
+18,48,mrs_barry,Mrs. Barry
+18,48,diana,Diana
+18,48,marilla,Marilla
+18,48,mrs_barry,Mrs. Barry
+18,48,diana,Diana
+18,48,diana,Diana
+18,48,diana,Diana
+18,50,marilla,Marilla
+18,50,mr_phillips,Mr. Phillips
+18,50,gertie,Gertie Pye
+18,50,minnie_andrews,Minnie Andrews
+18,50,mrs_barry,Mrs. Barry
+18,50,marilla,Marilla
+18,50,marilla,Marilla
+18,50,mrs_barry,Mrs. Barry
+18,50,anne,Anne
+18,50,marilla,Marilla
+18,51,marilla,Marilla
+18,52,anne,Anne
+18,52,diana,Diana
+18,52,diana,Diana
+18,52,diana,Diana
+18,52,mrs_barry,Mrs. Barry
+18,52,diana,Diana
+18,52,marilla,Marilla
+19,0,marilla,Marilla
+19,0,diana,Diana
+19,0,anne,Anne
+19,1,marilla,Marilla
+19,1,diana,Diana
+19,2,anne,Anne
+19,4,marilla,Marilla
+19,5,marilla,Marilla
+19,6,marilla,Marilla
+19,6,diana,Diana
+19,7,marilla,Marilla
+19,8,anne,Anne
+19,8,diana,Diana
+19,9,marilla,Marilla
+19,9,diana,Diana
+19,9,diana,Diana
+19,9,marilla,Marilla
+19,11,anne,Anne
+19,12,mrs_barry,Mrs. Barry
+19,12,diana,Diana
+19,13,anne,Anne
+19,13,diana,Diana
+19,13,marilla,Marilla
+19,13,prissy,Prissy Andrews
+19,13,marilla,Marilla
+19,13,marilla,Marilla
+19,13,marilla,Marilla
+19,14,anne,Anne
+19,15,marilla,Marilla
+19,15,anne,Anne
+19,15,mrs_barry,Mrs. Barry
+19,15,diana,Diana
+19,15,anne,Anne
+19,16,anne,Anne
+19,17,anne,Anne
+19,17,matthew,Matthew
+19,18,marilla,Marilla
+19,18,anne,Anne
+19,19,marilla,Marilla
+19,19,matthew,Matthew
+19,20,matthew,Matthew
+19,22,anne,Anne
+19,23,anne,Anne
+19,23,marilla,Marilla
+19,23,diana,Diana
+19,23,matthew,Matthew
+19,24,anne,Anne
+19,24,matthew,Matthew
+19,24,marilla,Marilla
+19,24,anne,Anne
+19,24,matthew,Matthew
+19,24,marilla,Marilla
+19,25,anne,Anne
+19,25,marilla,Marilla
+19,26,marilla,Marilla
+19,28,anne,Anne
+19,29,marilla,Marilla
+19,29,marilla,Marilla
+19,30,matthew,Matthew
+19,30,matthew,Matthew
+19,30,anne,Anne Shirley
+19,31,marilla,Marilla
+19,31,anne,Anne
+19,31,marilla,Marilla
+19,31,matthew,Matthew
+19,31,matthew,Matthew
+19,31,marilla,Marilla
+19,32,anne,Anne
+19,32,gilbert,Gilbert Blythe
+19,32,anne,Anne
+19,32,diana,Diana
+19,32,mr_phillips,Mr. Phillips
+19,33,anne,Anne
+19,33,carrie,Carrie Sloane
+19,33,marilla,Marilla
+19,33,carrie,Carrie Sloane
+19,34,anne,Anne
+19,34,diana,Diana
+19,34,diana,Diana
+19,34,anne,Anne
+19,34,anne,Anne
+19,34,diana,Diana
+19,35,anne,Anne
+19,35,diana,Diana
+19,36,diana,Diana
+19,36,anne,Anne
+19,37,diana,Diana
+19,37,anne,Anne
+19,37,diana,Diana
+19,38,diana,Diana
+19,39,anne,Anne
+19,39,diana,Diana
+19,39,prissy,Prissy Andrews
+19,39,anne,Anne
+19,39,anne,Anne
+19,39,anne,Anne
+19,39,mr_phillips,Mr. Phillips
+19,39,prissy,Prissy Andrews
+19,39,anne,Anne
+19,40,gilbert,Gilbert Blythe
+19,40,anne,Anne
+19,40,diana,Diana
+19,41,anne,Anne
+19,41,diana,Diana
+19,42,diana,Diana
+19,43,anne,Anne
+19,43,diana,Diana
+19,44,gilbert,Gilbert Blythe
+19,44,anne,Anne
+19,47,diana,Diana
+19,47,anne,Anne
+19,48,diana,Diana
+19,50,anne,Anne
+19,50,diana,Diana
+19,51,anne,Anne
+19,52,josephine,Aunt Josephine
+19,52,diana,Diana
+19,52,anne,Anne
+19,52,josephine,Aunt Josephine
+19,52,anne,Anne
+19,53,josephine,Aunt Josephine
+19,54,minnie_may,Minnie May
+19,55,josephine,Miss Josephine Barry
+19,55,mrs_barry,Mrs. Barry
+19,56,josephine,Aunt Josephine
+19,56,diana,Diana
+19,57,diana,Diana
+19,57,anne,Anne
+19,57,anne,Anne
+19,57,rachel,Mrs. Lynde
+19,57,marilla,Marilla
+19,58,diana,Diana
+19,58,josephine,Miss Barry
+19,58,rachel,Mrs. Lynde
+19,58,mrs_barry,Mrs. Barry
+19,58,josephine,Miss Barry
+19,58,josephine,Josephine Barry
+19,58,diana,Diana
+19,59,diana,Diana
+19,59,anne,Anne
+19,60,rachel,Mrs. Lynde
+19,60,josephine,Miss Barry
+19,60,diana,Diana
+19,60,josephine,Miss Barry
+19,60,mrs_barry,Mrs. Barry
+19,61,anne,Anne
+19,61,rachel,Mrs. Lynde
+19,63,anne,Anne
+19,63,rachel,Mrs. Lynde
+19,64,rachel,Mrs. Lynde
+19,65,anne,Anne
+19,66,rachel,Mrs. Lynde
+19,66,anne,Anne
+19,66,rachel,Mrs. Lynde
+19,66,diana,Diana
+19,67,josephine,Aunt Josephine
+19,67,anne,Anne
+19,68,diana,Diana
+19,68,anne,Anne
+19,69,anne,Anne
+19,70,diana,Diana
+19,70,anne,Anne Shirley
+19,71,anne,Anne
+19,72,diana,Diana
+19,73,anne,Anne Shirley
+19,74,anne,Anne
+19,74,diana,Diana
+19,75,diana,Diana
+19,76,anne,Anne
+19,77,josephine,Miss Josephine Barry
+19,77,diana,Diana
+19,78,josephine,Miss Josephine Barry
+19,79,anne,Anne
+19,81,diana,Diana
+19,81,diana,Diana
+19,81,josephine,Miss Barry
+19,82,diana,Diana
+19,83,anne,Anne
+19,83,josephine,Miss Barry
+19,83,diana,Diana
+19,83,diana,Diana
+19,83,josephine,Miss Barry
+19,83,diana,Diana
+19,86,anne,Anne
+19,86,josephine,Miss Barry
+19,87,josephine,Miss Barry
+19,87,diana,Diana
+19,89,anne,Anne
+19,89,marilla,Miss Marilla Cuthbert
+19,89,marilla,Miss Marilla Cuthbert
+19,89,diana,Diana
+19,90,josephine,Miss Barry
+19,91,josephine,Miss Barry
+19,91,diana,Diana
+19,92,anne,Anne
+19,93,marilla,Marilla
+19,93,matthew,Matthew
+19,94,josephine,Miss Barry
+19,94,anne,Anne
+19,95,josephine,Miss Barry
+19,96,anne,Anne
+19,97,josephine,Miss Barry
+19,97,anne,Anne
+19,97,marilla,Marilla
+19,97,matthew,Matthew
+20,1,anne,Anne
+20,1,diana,Diana
+20,1,marilla,Marilla
+20,1,diana,Diana
+20,1,marilla,Marilla
+20,1,marilla,Marilla
+20,1,marilla,Marilla
+20,1,charlie,Charlie Sloane
+20,1,arty_gillis,Arty Gillis
+20,1,arty_gillis,Arty
+20,1,mr_phillips,Mr. Phillips
+20,1,prissy,Prissy Andrews
+20,1,marilla,Marilla
+20,2,marilla,Marilla
+20,3,anne,Anne
+20,4,diana,Diana
+20,4,gilbert,Gil
+20,4,anne,Anne
+20,5,anne,Anne
+20,6,marilla,Marilla
+20,6,anne,Anne
+20,6,anne,Anne
+20,7,marilla,Marilla
+20,8,marilla,Marilla
+20,8,matthew,Matthew
+20,9,marilla,Marilla
+20,10,anne,Anne
+20,10,diana,Diana
+20,10,marilla,Marilla
+20,10,diana,Diana
+20,10,marilla,Marilla
+20,12,marilla,Marilla
+20,12,marilla,Marilla
+20,13,marilla,Marilla
+20,13,anne,Anne
+20,13,anne,Anne
+20,13,mrs_barry,Mrs. Barry
+20,13,diana,Diana
+20,14,anne,Anne
+20,16,anne,Anne
+20,16,marilla,Marilla
+20,17,anne,Anne Shirley
+20,18,anne,Anne
+20,20,marilla,Marilla
+20,20,anne,Anne
+20,21,marilla,Marilla
+20,23,anne,Anne
+20,25,anne,Anne
+20,25,diana,Diana
+20,25,marilla,Marilla
+20,25,marilla,Marilla
+20,25,marilla,Marilla
+20,26,marilla,Marilla
+20,26,anne,Anne Shirley
+20,27,anne,Anne
+20,27,marilla,Marilla
+20,28,anne,Anne
+20,29,marilla,Marilla
+20,29,anne,Anne
+20,29,charlie,Charlie Sloane
+20,29,charlie,Charlie Sloane
+20,29,mrs_thomas,Mrs. Thomas
+20,29,ruby,Ruby Gillis
+20,30,anne,Anne Shirley
+20,30,marilla,Marilla
+20,31,anne,Anne
+20,31,marilla,Marilla
+20,32,marilla,Marilla
+20,32,anne,Anne
+20,33,marilla,Marilla
+20,34,anne,Anne
+20,34,anne,Anne
+20,34,diana,Diana
+20,34,anne,Anne
+20,35,marilla,Marilla
+20,36,marilla,Marilla
+20,36,anne,Anne
+21,0,rachel,Mrs. Lynde
+21,0,anne,Anne
+21,0,marilla,Marilla
+21,1,mr_phillips,Mr. Phillips
+21,1,marilla,Marilla
+21,2,anne,Anne
+21,2,ruby,Ruby Gillis
+21,2,ruby,Ruby Gillis
+21,2,mr_phillips,Mr. Phillips
+21,2,marilla,Marilla
+21,2,mr_phillips,Mr. Phillips
+21,2,gilbert,Gil
+21,2,marilla,Marilla
+21,2,jane,Jane Andrews
+21,2,mr_phillips,Mr. Phillips
+21,2,marilla,Marilla
+21,2,mr_phillips,Mr. Phillips
+21,2,marilla,Marilla
+21,2,prissy,Prissy
+21,2,minnie_andrews,Minnie Andrews
+21,2,carrie,Carrie Sloane
+21,2,marilla,Marilla
+21,2,marilla,Marilla
+21,2,mr_phillips,Mr. Phillips
+21,2,rachel,Mrs. Lynde
+21,2,jane,Jane Andrews
+21,2,marilla,Marilla
+21,2,rachel,Mrs. Lynde
+21,3,marilla,Marilla
+21,3,rachel,Mrs. Lynde
+21,3,rachel,Mrs. Lynde
+21,4,mr_bentley,Mr. Bentley
+21,4,anne,Anne
+21,4,matthew,Matthew
+21,4,marilla,Marilla
+21,5,matthew,Matthew
+21,5,anne,Anne
+21,5,rachel,Mrs. Lynde
+21,5,mr_bentley,Mr. Bentley
+21,5,rachel,Mrs. Lynde
+21,5,matthew,Matthew
+21,5,rachel,Mrs. Lynde
+21,5,rachel,Mrs. Lynde
+21,5,matthew,Matthew
+21,5,mr_allan,Mr. Allan
+21,5,rachel,Mrs. Lynde
+21,5,rachel,Mrs. Lynde
+21,6,mrs_allan,Mrs. Allan
+21,6,anne,Anne
+21,7,mrs_allan,Mrs. Allan
+21,7,marilla,Marilla
+21,7,marilla,Marilla
+21,8,marilla,Marilla
+21,9,ruby,Ruby Gillis
+21,9,mrs_allan,Mrs. Allan
+21,9,mrs_allan,Mrs. Allan
+21,9,marilla,Marilla
+21,9,mrs_allan,Mrs. Allan
+21,9,mrs_allan,Mrs. Allan
+21,9,mr_bell,Mr. Superintendent Bell
+21,10,mr_bell,Mr. Bell
+21,10,marilla,Marilla
+21,10,mr_bell,Mr. Bell
+21,11,anne,Anne
+21,11,mrs_allan,Mrs. Allan
+21,12,mrs_allan,Mrs. Allan
+21,12,marilla,Marilla
+21,12,matthew,Matthew
+21,12,mr_bentley,Mr. Bentley
+21,13,anne,Anne
+21,13,marilla,Marilla
+21,13,mrs_allan,Mrs. Allan
+21,14,marilla,Marilla
+21,15,marilla,Marilla
+21,15,anne,Anne
+21,15,diana,Diana
+21,16,diana,Diana
+21,16,marilla,Marilla
+21,16,diana,Diana
+21,16,marilla,Marilla
+21,16,marilla,Marilla
+21,16,rachel,Mrs. Lynde
+21,16,mr_allan,Mr. Allan
+21,16,diana,Diana
+21,17,diana,Diana
+21,18,anne,Anne
+21,18,diana,Diana
+21,19,diana,Diana
+21,19,diana,Diana
+21,19,diana,Diana
+21,20,anne,Anne
+21,20,diana,Diana
+21,21,anne,Anne
+21,22,marilla,Marilla
+21,22,rachel,Mrs. Lynde
+21,22,rachel,Mrs. Lynde
+21,22,marilla,Marilla
+21,23,marilla,Marilla
+21,24,anne,Anne
+21,24,mrs_allan,Mrs. Allan
+21,25,marilla,Marilla
+21,26,marilla,Marilla
+21,27,mrs_barry,Mrs. Barry
+21,27,anne,Anne
+21,28,marilla,Marilla
+21,28,mrs_barry,Mrs. Barry
+21,29,anne,Anne
+21,29,mrs_barry,Mrs. Barry
+21,30,anne,Anne
+21,30,marilla,Marilla
+21,30,anne,Anne
+21,30,mrs_allan,Mrs. Allan
+21,31,matthew,Matthew
+21,31,anne,Anne
+21,31,marilla,Marilla
+21,31,anne,Anne
+21,31,mrs_allan,Mrs. Allan
+21,32,anne,Anne
+21,32,mrs_allan,Mrs. Allan
+21,32,marilla,Marilla
+21,32,anne,Anne
+21,33,mrs_allan,Mrs. Allan
+21,33,anne,Anne
+21,34,mrs_allan,Mrs. Allan
+21,34,marilla,Marilla
+21,35,mrs_allan,Mrs. Allan
+21,35,marilla,Marilla
+21,36,anne,Anne Shirley
+21,37,marilla,Marilla
+21,37,anne,Anne
+21,38,mrs_allan,Mrs. Allan
+21,38,anne,Anne
+21,39,anne,Anne
+21,39,marilla,Marilla
+21,41,anne,Anne
+21,42,marilla,Marilla
+21,43,anne,Anne
+21,44,anne,Anne
+21,47,marilla,Marilla
+21,47,anne,Anne
+21,47,diana,Diana
+21,47,gilbert,Gil
+21,47,marilla,Marilla
+21,47,mrs_allan,Mrs. Allan
+21,47,rachel,Mrs. Lynde
+21,47,mrs_allan,Mrs. Allan
+21,47,marilla,Marilla
+21,49,anne,Anne
+21,49,mrs_allan,Mrs. Allan
+21,50,anne,Anne
+21,51,anne,Anne
+21,51,mrs_allan,Mrs. Allan
+21,52,marilla,Miss Cuthbert
+21,53,anne,Anne
+21,53,mrs_allan,Mrs. Allan
+21,53,anne,Anne
+21,54,marilla,Marilla
+21,55,marilla,Marilla
+21,55,anne,Anne
+21,56,anne,Anne
+21,56,marilla,Marilla
+21,58,marilla,Marilla
+21,59,marilla,Marilla
+21,59,jerry,Jerry Buote
+22,0,marilla,Marilla
+22,0,anne,Anne
+22,1,anne,Anne
+22,2,marilla,Marilla
+22,2,mrs_allan,Mrs. Allan
+22,2,marilla,Marilla
+22,2,anne,Miss Anne Shirley
+22,3,mrs_allan,Mrs. Allan
+22,3,marilla,Marilla
+22,4,anne,Anne
+22,4,marilla,Marilla
+22,4,marilla,Marilla
+22,4,anne,Anne
+22,4,anne,Anne
+22,4,marilla,Marilla
+22,4,anne,Anne
+22,5,anne,Anne
+22,5,matthew,Matthew
+22,5,anne,Anne
+22,6,matthew,Matthew
+22,6,anne,Anne
+22,7,marilla,Marilla
+22,7,marilla,Marilla
+22,8,anne,Anne
+22,8,mrs_allan,Mrs. Allan
+22,8,marilla,Marilla
+22,8,anne,Anne
+22,9,marilla,Marilla
+22,10,anne,Anne
+22,10,marilla,Marilla
+22,10,marilla,Marilla
+22,11,anne,Anne
+22,12,marilla,Marilla
+22,12,mrs_allan,Mrs. Allan
+22,12,marilla,Marilla
+22,12,rachel,Mrs. Lynde
+22,12,mrs_allan,Mrs. Allan
+22,12,matthew,Matthew
+22,12,mrs_allan,Mrs. Allan
+22,12,rachel,Mrs. Lynde
+22,12,mrs_allan,Mrs. Allan
+22,12,mrs_allan,Mrs. Allan
+22,12,diana,Diana
+22,12,mrs_allan,Mrs. Allan
+22,12,mrs_thomas,Mrs. Thomas
+22,12,marilla,Marilla
+22,12,mrs_allan,Mrs. Allan
+22,12,rachel,Mrs. Lynde
+22,12,marilla,Marilla
+22,12,miss_stacy,Miss Muriel Stacy
+22,12,rachel,Mrs. Lynde
+23,0,anne,Anne
+23,1,diana,Diana Barry
+23,2,anne,Anne
+23,2,marilla,Marilla
+23,5,carrie,Carrie Sloane
+23,5,ruby,Ruby Gillis
+23,5,ruby,Ruby Gillis
+23,5,carrie,Carrie Sloane
+23,6,josie,Josie Pye
+23,6,jane,Jane Andrews
+23,6,jane,Jane Andrews
+23,7,josie,Josie
+23,7,anne,Anne Shirley
+23,7,josie,Josie Pye
+23,7,josie,Josie
+23,7,josie,Josie
+23,7,anne,Anne
+23,8,anne,Anne
+23,10,josie,Josie
+23,11,anne,Anne
+23,12,josie,Josie
+23,13,anne,Anne
+23,14,anne,Anne
+23,14,diana,Diana
+23,14,josie,Josie Pye
+23,15,anne,Anne
+23,15,diana,Diana
+23,16,anne,Anne
+23,17,anne,Anne
+23,17,diana,Diana
+23,17,diana,Diana
+23,17,ruby,Ruby Gillis
+23,17,anne,Anne
+23,18,anne,Anne
+23,18,diana,Diana
+23,18,anne,Anne
+23,18,anne,Anne
+23,19,josie,Josie Pye
+23,19,anne,Anne Shirley
+23,19,anne,Anne
+23,20,diana,Diana
+23,21,carrie,Carrie Sloane
+23,21,anne,Anne
+23,22,anne,Anne
+23,22,mrs_barry,Mrs. Barry
+23,22,anne,Anne
+23,23,mrs_barry,Mrs. Barry
+23,24,anne,Anne
+23,24,diana,Diana
+23,24,jane,Jane
+23,25,marilla,Marilla
+23,25,mr_barry,Mr. Barry
+23,25,mrs_barry,Mrs. Barry
+23,25,anne,Anne
+23,26,marilla,Marilla
+23,26,anne,Anne
+23,26,anne,Anne
+23,26,anne,Anne
+23,26,anne,Anne
+23,27,mr_barry,Mr. Barry
+23,27,marilla,Marilla
+23,28,anne,Anne
+23,29,marilla,Marilla
+23,29,marilla,Marilla
+23,30,marilla,Marilla
+23,30,mr_barry,Mr. Barry
+23,31,anne,Anne
+23,32,matthew,Matthew
+23,32,anne,Anne
+23,33,marilla,Marilla
+23,34,marilla,Marilla
+23,35,marilla,Marilla
+23,36,anne,Anne
+23,36,marilla,Marilla
+23,37,marilla,Marilla
+23,38,anne,Anne
+23,39,marilla,Marilla
+23,39,josie,Josie Pye
+23,39,marilla,Marilla
+23,39,gilbert,Gil
+23,39,marilla,Marilla
+23,40,marilla,Marilla
+23,41,anne,Anne
+23,41,marilla,Marilla
+23,42,anne,Anne
+23,43,marilla,Marilla
+23,43,anne,Anne
+23,43,marilla,Marilla
+23,43,mr_bell,Superintendent Bell
+23,43,mr_bell,Superintendent Bell
+23,43,mrs_allan,Mrs. Allan
+23,43,mrs_allan,Mrs. Allan
+23,43,marilla,Marilla
+23,43,rachel,Mrs. Lynde
+23,43,josie,Josie Pye
+23,43,diana,Diana
+23,43,diana,Diana
+23,43,josie,Josie Pye
+23,43,josie,Josie
+23,43,diana,Diana
+23,43,ruby,Ruby Gillis
+23,43,jane,Jane Andrews
+23,43,miss_stacy,Miss Stacy
+23,43,rachel,Mrs. Lynde
+23,43,miss_stacy,Miss Stacy
+23,44,anne,Anne
+23,44,marilla,Marilla
+24,0,anne,Anne
+24,0,diana,Diana
+24,0,ruby,Ruby Gillis
+24,0,carrie,Carrie Sloane
+24,0,julia_bell,Julia Bell
+24,0,anne,Anne
+24,1,miss_stacy,Miss Stacy
+24,1,anne,Anne
+24,1,matthew,Matthew
+24,1,marilla,Marilla
+24,2,miss_stacy,Miss Stacy
+24,2,marilla,Marilla
+24,2,ruby,Ruby Gillis
+24,3,matthew,Matthew
+24,4,anne,Anne
+24,5,rachel,Mrs. Lynde
+24,5,marilla,Marilla
+24,5,miss_stacy,Miss Stacy
+24,6,anne,Anne
+24,6,marilla,Marilla
+24,6,miss_stacy,Miss Stacy
+24,8,marilla,Marilla
+24,8,miss_stacy,Miss Stacy
+24,8,miss_stacy,Miss Stacy
+24,9,marilla,Marilla
+24,10,miss_stacy,Miss Stacy
+24,10,anne,Anne Shirley
+24,10,marilla,Marilla
+24,10,marilla,Marilla
+24,12,anne,Anne
+24,12,marilla,Marilla
+24,14,diana,Diana
+24,14,marilla,Marilla
+24,14,diana,Diana
+24,14,ruby,Ruby
+24,14,marilla,Marilla
+24,14,josie,Josie Pye
+24,14,josie,Josie
+24,14,jane,Jane Andrews
+24,14,josie,Josie
+24,14,josie,Josie
+24,14,ruby,Ruby Gillis
+24,14,marilla,Marilla
+24,14,anne,Anne
+24,16,anne,Anne
+24,16,matthew,Matthew
+24,16,anne,Anne
+24,17,anne,Anne
+24,17,matthew,Matthew
+24,17,marilla,Marilla
+24,17,anne,Anne
+24,17,marilla,Marilla
+25,0,matthew,Matthew
+25,0,anne,Anne
+25,0,matthew,Matthew
+25,0,anne,Anne
+25,0,matthew,Matthew
+25,0,matthew,Matthew
+25,0,anne,Anne
+25,0,matthew,Matthew
+25,1,matthew,Matthew
+25,1,anne,Anne
+25,1,marilla,Marilla
+25,1,anne,Anne
+25,1,anne,Anne
+25,1,matthew,Matthew
+25,2,marilla,Marilla
+25,2,matthew,Matthew
+25,2,anne,Anne
+25,3,matthew,Matthew
+25,3,anne,Anne
+25,3,marilla,Marilla
+25,3,matthew,Matthew
+25,3,anne,Anne
+25,3,marilla,Marilla
+25,4,marilla,Marilla
+25,4,marilla,Marilla
+25,4,diana,Diana Barry
+25,4,matthew,Matthew
+25,4,matthew,Matthew
+25,4,marilla,Marilla
+25,5,matthew,Matthew
+25,5,matthew,Matthew
+25,6,matthew,Matthew
+25,6,william_blair,William Blair
+25,6,william_blair,William Blair
+25,6,william_blair,William Blair
+25,6,matthew,Matthew
+25,6,matthew,Matthew
+25,7,matthew,Matthew
+25,7,matthew,Matthew
+25,8,matthew,Mr. Cuthbert
+25,8,miss_harris,Miss Lucilla Harris
+25,9,matthew,Matthew
+25,10,miss_harris,Miss Harris
+25,12,matthew,Matthew
+25,13,miss_harris,Miss Harris
+25,13,matthew,Mr. Cuthbert
+25,13,matthew,Matthew
+25,14,miss_harris,Miss Harris
+25,14,matthew,Matthew Cuthbert
+25,16,matthew,Matthew
+25,16,miss_harris,Miss Harris
+25,18,miss_harris,Miss Harris
+25,19,matthew,Matthew
+25,20,miss_harris,Miss Harris
+25,21,matthew,Matthew
+25,22,matthew,Matthew
+25,22,marilla,Marilla
+25,23,marilla,Marilla
+25,23,jerry,Jerry
+25,23,william_blair,William Blair
+25,24,matthew,Matthew
+25,25,matthew,Matthew
+25,25,marilla,Marilla
+25,25,matthew,Matthew
+25,25,rachel,Mrs. Lynde
+25,25,matthew,Matthew
+25,25,rachel,Mrs. Lynde
+25,26,anne,Anne
+25,26,anne,Anne
+25,26,william_blair,William Blair
+25,26,marilla,Marilla
+25,26,anne,Anne
+25,26,anne,Anne
+25,27,matthew,Matthew
+25,28,matthew,Matthew
+25,28,rachel,Mrs. Lynde
+25,28,matthew,Matthew
+25,29,marilla,Marilla
+25,29,marilla,Marilla
+25,29,marilla,Marilla Cuthbert
+25,29,anne,Anne
+25,29,matthew,Matthew
+25,30,marilla,Marilla
+25,30,matthew,Matthew
+25,30,rachel,Mrs. Lynde
+25,30,marilla,Marilla
+25,30,rachel,Mrs. Lynde
+25,30,matthew,Matthew
+25,30,anne,Anne
+25,30,marilla,Marilla
+25,31,matthew,Matthew
+25,31,anne,Anne
+25,31,anne,Anne
+25,31,matthew,Matthew
+25,32,anne,Anne
+25,32,anne,Anne
+25,33,marilla,Marilla
+25,33,matthew,Matthew
+25,33,matthew,Matthew
+25,33,matthew,Matthew
+25,34,matthew,Matthew
+25,34,marilla,Marilla
+25,35,anne,Anne
+25,36,anne,Anne
+25,36,matthew,Matthew
+25,36,anne,Anne
+25,37,anne,Anne
+25,38,matthew,Matthew
+25,38,anne,Anne
+25,38,matthew,Matthew
+25,39,marilla,Marilla
+25,39,anne,Anne
+25,39,matthew,Matthew
+25,39,rachel,Mrs. Lynde
+25,40,anne,Anne
+25,40,rachel,Mrs. Lynde
+25,41,diana,Diana
+25,41,anne,Anne
+25,42,diana,Diana
+25,42,matthew,Matthew
+25,43,diana,Diana
+25,43,josephine,Aunt Josephine
+25,44,anne,Anne
+25,44,anne,Anne
+25,45,anne,Anne
+25,45,diana,Diana
+25,46,diana,Diana
+25,46,ruby,Ruby
+25,46,josie,Josie Pye
+25,46,rob_wright,Rob Wright
+25,46,gertie,Gertie Pye
+25,48,anne,Anne
+25,48,josie,Josie Pye
+25,49,anne,Anne
+25,49,diana,Diana
+25,50,diana,Diana
+25,50,mr_allan,Mr. Allan
+25,51,diana,Diana
+25,51,diana,Diana
+25,52,anne,Anne
+25,53,diana,Diana
+25,53,mr_allan,Mr. Allan
+25,53,diana,Diana
+25,54,diana,Diana
+25,56,diana,Diana
+25,56,gilbert,Gilbert Blythe
+25,56,anne,Anne
+25,56,gilbert,Gil
+25,56,gilbert,Gil
+25,57,anne,Anne
+25,57,diana,Diana
+25,58,marilla,Marilla
+25,58,matthew,Matthew
+25,58,anne,Anne
+25,59,anne,Anne
+25,59,matthew,Matthew
+25,60,marilla,Marilla
+25,60,matthew,Matthew
+25,60,anne,Anne
+25,61,matthew,Matthew
+25,61,marilla,Marilla
+25,62,marilla,Marilla
+25,62,rachel,Mrs. Lynde
+25,62,anne,Anne
+25,63,matthew,Matthew
+26,0,anne,Anne
+26,0,diana,Diana
+26,1,diana,Diana
+26,1,marilla,Marilla
+26,1,marilla,Marilla
+26,1,rachel,Mrs. Lynde
+26,2,ruby,Ruby Gillis
+26,2,josie,Josie Pye
+26,2,julia_bell,Julia Bell
+26,2,josie,Josie Pye
+26,2,bessie_wright,Bessie Wright
+26,2,julia_bell,Julia Bell
+26,2,bessie_wright,Bessie
+26,2,julia_bell,Julia
+26,2,charlie,Charlie Sloane
+26,2,moody,Moody Spurgeon MacPherson
+26,2,moody,Moody Spurgeon
+26,2,anne,Anne Shirley
+26,2,moody,Moody Spurgeon
+26,2,moody,Moody Spurgeon
+26,2,ella_may,Ella May
+26,2,anne,Anne Shirley
+26,2,miss_stacy,Miss Stacy
+26,3,anne,Anne
+26,3,diana,Diana
+26,3,anne,Anne
+26,3,miss_stacy,Miss Stacy
+26,4,diana,Diana
+26,4,anne,Anne
+26,5,ruby,Ruby Gillis
+26,5,diana,Diana
+26,6,ruby,Ruby Gillis
+26,6,anne,Anne
+26,6,mrs_allan,Mrs. Allan
+26,6,josie,Josie Pye
+26,6,mrs_allan,Mrs. Allan
+26,6,mr_allan,Mr. Allan
+26,6,rachel,Mrs. Lynde
+26,6,diana,Diana
+26,6,mrs_allan,Mrs. Allan
+26,7,diana,Diana
+26,7,alice_bell,Alice Bell
+26,8,alice_bell,Alice Bell
+26,8,anne,Anne
+26,8,diana,Diana
+26,9,diana,Diana
+26,9,miss_stacy,Miss Stacy
+26,10,anne,Anne
+26,11,diana,Diana
+26,12,anne,Anne
+26,13,marilla,Marilla
+26,13,matthew,Matthew
+26,14,diana,Diana
+26,16,diana,Diana
+26,17,ruby,Ruby Gillis
+26,17,ruby,Ruby
+26,17,malcolm_andrews,Malcolm Andrews
+26,17,malcolm_andrews,Malcolm
+26,17,ruby,Ruby Gillis
+26,17,diana,Diana
+26,18,diana,Diana
+26,18,matthew,Matthew
+26,18,anne,Anne
+26,19,anne,Anne
+26,19,diana,Diana
+26,19,miss_stacy,Miss Stacy
+26,20,diana,Diana
+26,20,anne,Anne
+26,20,jane,Jane Andrews
+26,20,ruby,Ruby Gillis
+26,20,ruby,Ruby Gillis
+26,21,anne,Anne
+26,21,marilla,Marilla
+26,21,ruby,Ruby Gillis
+26,21,jane,Jane
+26,21,jane,Jane
+26,21,diana,Diana
+26,22,marilla,Marilla
+26,23,marilla,Marilla
+26,23,anne,Anne
+26,23,mr_allan,Mr. Allan
+26,23,mrs_allan,Mrs. Allan
+26,23,jane,Jane
+26,23,ruby,Ruby
+26,23,diana,Diana
+26,23,josephine,Aunt Josephine
+26,23,josephine,Aunt Josephine
+26,23,josephine,Miss Josephine Barry
+26,23,josephine,Miss Barry
+26,23,mrs_allan,Mrs. Allan
+26,23,mrs_allan,Mrs. Allan
+26,23,marilla,Marilla
+26,24,marilla,Marilla
+26,24,mrs_allan,Mrs. Allan
+26,25,anne,Anne
+26,25,marilla,Marilla
+26,25,rachel,Mrs. Lynde
+26,25,rachel,Mrs. Lynde
+26,25,rachel,Mrs. Lynde
+26,25,marilla,Marilla
+26,26,anne,Anne
+26,26,marilla,Marilla
+27,0,marilla,Marilla
+27,0,marilla,Marilla
+27,0,marilla,Marilla
+27,1,marilla,Marilla
+27,1,anne,Anne
+27,2,marilla,Marilla
+27,2,anne,Anne
+27,2,anne,Anne
+27,2,matthew,Matthew
+27,3,anne,Miss Anne
+27,3,marilla,Marilla
+27,3,matthew,Matthew
+27,3,diana,Diana
+27,3,mrs_allan,Mrs. Allan
+27,3,rachel,Rachel Lynde
+27,3,mrs_allan,Mrs. Allan
+27,3,anne,Anne
+27,3,rachel,Rachel
+27,3,anne,Anne
+27,3,rachel,Rachel Lynde
+27,3,anne,Anne
+27,4,matthew,Matthew
+27,4,marilla,Marilla
+27,4,marilla,Marilla
+27,4,anne,Anne
+27,5,marilla,Marilla
+27,5,matthew,Matthew
+27,6,anne,Anne
+27,6,marilla,Marilla
+27,6,anne,Anne
+27,6,anne,Anne
+27,7,marilla,Marilla
+27,7,anne,Anne
+27,9,marilla,Marilla
+27,10,anne,Anne
+27,11,marilla,Marilla
+27,11,marilla,Marilla
+27,12,marilla,Marilla
+27,12,anne,Anne Shirley
+27,13,anne,Anne
+27,14,marilla,Marilla
+27,15,marilla,Marilla
+27,15,anne,Anne
+27,16,anne,Anne Shirley
+27,17,marilla,Marilla
+27,17,anne,Anne
+27,18,anne,Anne
+27,18,marilla,Marilla
+27,19,marilla,Marilla
+27,21,anne,Anne Shirley
+27,22,anne,Anne
+27,22,marilla,Marilla
+27,23,marilla,Marilla
+27,24,marilla,Marilla
+27,24,anne,Anne
+27,24,marilla,Marilla
+27,24,mrs_allan,Mrs. Allan
+27,27,anne,Anne Shirley
+27,28,marilla,Marilla
+27,29,marilla,Marilla
+27,29,anne,Anne
+27,30,anne,Anne
+27,31,marilla,Marilla
+27,31,anne,Anne
+27,31,diana,Diana
+27,31,rachel,Mrs. Lynde
+27,31,marilla,Marilla
+27,31,josie,Josie Pye
+27,31,marilla,Marilla
+27,31,josie,Josie Pye
+27,32,anne,Anne
+27,32,diana,Diana
+27,32,marilla,Marilla
+27,33,anne,Anne
+27,34,anne,Anne
+27,34,marilla,Marilla
+27,35,marilla,Marilla
+27,36,anne,Anne
+27,36,marilla,Marilla
+27,36,anne,Anne
+27,40,anne,Anne
+27,40,josie,Josie Pye
+27,40,anne,Anne
+27,41,josie,Josie
+27,41,anne,Anne
+27,41,marilla,Marilla
+27,41,marilla,Marilla
+27,41,mrs_allan,Mrs. Allan
+27,41,miss_stacy,Miss Stacy
+27,41,diana,Diana
+27,41,marilla,Marilla
+27,43,marilla,Marilla
+28,0,anne,Anne
+28,0,diana,Diana
+28,1,ruby,Ruby Gillis
+28,2,jane,Jane Andrews
+28,2,anne,Anne
+28,3,anne,Anne
+28,3,ruby,Ruby
+28,4,ruby,Ruby
+28,4,diana,Diana
+28,5,anne,Anne
+28,5,diana,Diana
+28,6,diana,Diana
+28,6,anne,Anne
+28,7,ruby,Ruby
+28,7,jane,Jane
+28,7,diana,Diana
+28,7,anne,Anne
+28,8,anne,Anne
+28,8,diana,Diana
+28,8,mr_bell,Mr. Bell
+28,8,anne,Anne
+28,8,diana,Diana
+28,8,mr_barry,Mr. Barry
+28,9,anne,Anne
+28,9,anne,Anne
+28,10,anne,Anne
+28,11,anne,Anne
+28,11,ruby,Ruby
+28,11,jane,Jane
+28,11,diana,Diana
+28,11,diana,Diana
+28,12,anne,Anne
+28,13,ruby,Ruby Gillis
+28,13,rachel,Mrs. Lynde
+28,14,ruby,Ruby
+28,14,rachel,Mrs. Lynde
+28,14,anne,Anne
+28,14,rachel,Mrs. Lynde
+28,14,jane,Jane
+28,15,jane,Jane
+28,15,anne,Anne
+28,16,jane,Jane
+28,16,diana,Diana
+28,16,ruby,Ruby
+28,16,anne,Anne
+28,17,diana,Diana
+28,17,jane,Jane
+28,17,ruby,Ruby
+28,18,anne,Anne
+28,18,anne,Anne
+28,19,anne,Anne
+28,20,mrs_allan,Mrs. Allan
+28,20,mrs_allan,Mrs. Allan
+28,20,mrs_allan,Mrs. Allan
+28,21,ruby,Ruby
+28,21,jane,Jane
+28,21,diana,Diana
+28,21,anne,Anne
+28,21,anne,Anne
+28,22,anne,Anne
+28,23,gilbert,Gilbert Blythe
+28,23,mr_harmon_andrews,Harmon Andrews
+28,24,gilbert,Gilbert
+28,25,anne,Anne Shirley
+28,26,anne,Anne
+28,26,gilbert,Gilbert Blythe
+28,27,anne,Anne
+28,27,gilbert,Gilbert
+28,28,anne,Anne
+28,29,gilbert,Gilbert
+28,29,anne,Anne
+28,30,gilbert,Gilbert
+28,31,anne,Anne
+28,32,anne,Anne
+28,32,gilbert,Gilbert
+28,32,gilbert,Gilbert
+28,32,gilbert,Gilbert Blythe
+28,33,gilbert,Gilbert Blythe
+28,34,gilbert,Gilbert
+28,34,anne,Anne Shirley
+28,35,anne,Anne
+28,35,gilbert,Gilbert
+28,35,anne,Anne
+28,36,jane,Jane
+28,36,diana,Diana
+28,36,mrs_barry,Mrs. Barry
+28,36,ruby,Ruby Gillis
+28,36,jane,Jane
+28,36,diana,Diana
+28,36,marilla,Marilla
+28,36,matthew,Matthew
+28,37,anne,Anne
+28,37,diana,Diana
+28,37,anne,Anne
+28,37,ruby,Ruby
+28,37,anne,Anne
+28,38,anne,Anne
+28,38,gilbert,Gilbert Blythe
+28,39,anne,Anne
+28,39,jane,Jane
+28,40,anne,Anne
+28,40,jane,Jane Andrews
+28,40,diana,Diana
+28,41,anne,Anne
+28,42,anne,Anne
+28,42,marilla,Marilla
+28,43,marilla,Marilla
+28,43,anne,Anne
+28,44,marilla,Marilla
+28,45,anne,Anne
+28,45,marilla,Marilla
+28,46,marilla,Marilla
+28,47,matthew,Matthew
+28,47,anne,Anne
+28,47,marilla,Marilla
+28,48,anne,Anne
+28,48,anne,Anne
+29,0,anne,Anne
+29,1,anne,Anne
+29,1,miss_stacy,Miss Stacy
+29,3,diana,Diana
+29,3,anne,Anne
+29,4,diana,Diana
+29,5,diana,Diana
+29,5,anne,Anne
+29,6,mrs_allan,Mrs. Allan
+29,6,anne,Anne
+29,8,jane,Jane
+29,9,diana,Diana
+29,10,anne,Anne
+29,10,moody,Moody Spurgeon MacPherson
+29,11,diana,Diana
+29,11,josephine,Aunt Josephine
+29,11,josephine,Aunt Josephine
+29,12,diana,Diana
+29,12,anne,Anne
+29,12,marilla,Marilla
+29,12,jane,Jane
+29,12,marilla,Marilla
+29,12,jane,Jane
+29,12,diana,Diana
+29,13,diana,Diana
+29,13,marilla,Marilla
+29,13,anne,Anne
+29,13,jane,Jane
+29,13,ruby,Ruby
+29,14,anne,Anne
+29,14,marilla,Marilla
+29,14,diana,Diana
+29,14,marilla,Marilla
+29,14,matthew,Matthew
+29,14,rachel,Mrs. Lynde
+29,14,matthew,Matthew
+29,14,marilla,Marilla
+29,14,matthew,Matthew
+29,14,diana,Diana
+29,14,marilla,Marilla
+29,15,marilla,Marilla
+29,15,anne,Anne
+29,15,mr_barry,Mr. Barry
+29,15,mr_barry,Mr. Barry
+29,15,anne,Anne
+29,15,diana,Diana
+29,16,anne,Anne
+29,16,matthew,Matthew
+29,16,marilla,Marilla
+29,16,anne,Anne
+29,16,mr_barry,Mr. Barry
+29,16,diana,Diana
+29,17,anne,Anne
+29,17,diana,Diana
+29,17,anne,Anne
+29,17,josephine,Miss Barry
+29,18,anne,Anne
+29,19,anne,Anne
+29,19,josephine,Miss Barry
+29,20,anne,Anne
+29,20,marilla,Marilla
+29,20,josephine,Miss Barry
+29,21,diana,Diana
+29,21,julia_bell,Julia Bell
+29,22,anne,Anne
+29,22,diana,Diana
+29,23,anne,Anne
+29,23,diana,Diana
+29,24,josephine,Miss Barry
+29,25,anne,Anne
+29,25,marilla,Marilla
+29,25,josie,Josie Pye
+29,25,marilla,Marilla
+29,25,josie,Josie
+29,25,mr_harmon_andrews,Mr. Harmon Andrews
+29,25,mr_bell,Mr. Bell
+29,25,diana,Diana
+29,25,rachel,Mrs. Lynde
+29,25,rachel,Mrs. Lynde
+29,25,marilla,Marilla
+29,25,josephine,Miss Barry
+29,25,rachel,Mrs. Lynde
+29,25,rachel,Mrs. Lynde
+29,25,diana,Diana
+29,25,mrs_allan,Mrs. Allan
+29,25,marilla,Marilla
+29,25,josephine,Miss Barry
+29,25,diana,Diana
+29,25,marilla,Marilla
+29,25,josephine,Miss Barry
+29,25,marilla,Marilla
+29,26,josephine,Miss Barry
+29,26,anne,Anne
+29,27,marilla,Marilla
+29,27,josephine,Miss Barry
+29,27,marilla,Marilla
+29,27,diana,Diana
+29,27,josephine,Miss Barry
+29,27,marilla,Marilla
+29,27,josephine,Miss Barry
+29,27,josephine,Miss Barry
+29,27,marilla,Marilla
+29,28,mr_barry,Mr. Barry
+29,29,josephine,Miss Barry
+29,30,diana,Diana
+29,31,anne,Anne
+29,32,anne,Anne
+29,32,diana,Diana
+29,32,anne,Anne
+29,32,josephine,Miss Barry
+29,32,josephine,Miss Barry
+29,32,anne,Anne
+29,32,josephine,Miss Barry
+29,32,anne,Anne
+29,33,marilla,Marilla Cuthbert
+29,33,anne,Anne
+29,34,anne,Anne
+29,34,diana,Diana
+29,35,anne,Anne
+29,36,anne,Anne
+29,37,marilla,Marilla
+29,38,anne,Anne
+29,38,marilla,Marilla
+29,39,marilla,Marilla
+29,39,matthew,Matthew
+29,40,anne,Anne
+29,40,matthew,Matthew
+29,40,marilla,Marilla
+30,0,marilla,Marilla
+30,2,anne,Anne
+30,3,marilla,Marilla
+30,3,marilla,Marilla
+30,3,anne,Anne
+30,3,anne,Anne
+30,3,marilla,Marilla
+30,3,marilla,Marilla
+30,3,marilla,Marilla
+30,4,anne,Anne
+30,4,marilla,Marilla
+30,4,miss_stacy,Miss Stacy
+30,4,diana,Diana
+30,5,anne,Anne
+30,6,marilla,Marilla
+30,6,diana,Diana
+30,6,diana,Diana
+30,6,diana,Diana
+30,6,diana,Diana
+30,6,rachel,Mrs. Lynde
+30,6,myrtle_bell,Myrtle Bell
+30,6,ruby,Ruby Gillis
+30,6,ruby,Ruby
+30,6,ruby,Ruby Gillis
+30,6,diana,Diana
+30,6,diana,Diana
+30,6,diana,Diana
+30,6,marilla,Marilla
+30,6,miss_stacy,Miss Stacy
+30,6,diana,Diana
+30,6,marilla,Marilla
+30,6,marilla,Marilla
+30,6,miss_stacy,Miss Stacy
+30,7,anne,Anne
+30,8,anne,Anne
+30,9,marilla,Marilla
+30,9,miss_stacy,Miss Stacy
+30,9,jane,Jane Andrews
+30,9,miss_stacy,Miss Stacy
+30,9,marilla,Marilla
+30,9,josie,Josie Pye
+30,9,miss_stacy,Miss Stacy
+30,9,marilla,Marilla
+30,9,miss_stacy,Miss Stacy
+30,9,miss_stacy,Miss Stacy
+30,10,miss_stacy,Miss Stacy
+30,10,anne,Anne
+30,11,anne,Anne
+30,11,miss_stacy,Miss Stacy
+30,11,mrs_allan,Mrs. Allan
+30,11,miss_stacy,Miss Stacy
+30,11,ruby,Ruby Gillis
+30,11,marilla,Marilla
+30,11,miss_stacy,Miss Stacy
+30,11,miss_stacy,Miss Stacy
+30,11,marilla,Marilla
+30,12,marilla,Marilla
+30,12,miss_stacy,Miss Stacy
+30,13,marilla,Marilla
+30,13,anne,Anne
+30,13,marilla,Marilla
+30,14,miss_stacy,Miss Stacy
+30,14,matthew,Matthew
+30,14,anne,Anne
+30,15,marilla,Marilla
+30,15,anne,Anne
+30,15,ruby,Ruby
+30,15,jane,Jane
+30,15,prissy,Prissy
+30,15,prissy,Prissy
+30,16,matthew,Matthew
+30,16,matthew,Matthew
+30,16,anne,Anne
+30,17,marilla,Marilla
+30,17,anne,Anne
+30,17,marilla,Marilla
+30,17,matthew,Matthew
+30,18,miss_stacy,Miss Stacy
+30,18,marilla,Marilla
+30,18,anne,Anne
+30,18,miss_stacy,Miss Stacy
+30,18,miss_stacy,Miss Stacy
+30,19,anne,Anne
+30,19,mr_allan,Mr. Allan
+30,19,miss_stacy,Miss Stacy
+30,19,marilla,Marilla
+30,20,gilbert,Gilbert Blythe
+30,20,anne,Anne Shirley
+30,20,ruby,Ruby Gillis
+30,20,jane,Jane Andrews
+30,20,josie,Josie Pye
+30,20,charlie,Charlie Sloane
+30,20,moody,Moody Spurgeon MacPherson
+30,20,diana,Diana Barry
+30,20,anne,Anne
+30,20,minnie_may,Minnie May
+30,20,diana,Diana
+30,20,anne,Anne
+30,20,diana,Diana
+30,20,anne,Anne
+30,20,gilbert,Gilbert Blythe
+30,20,josie,Josie Pye
+30,21,marilla,Marilla
+30,21,mr_allan,Mr. Allan
+30,21,diana,Diana
+30,21,diana,Diana
+30,21,rachel,Mrs. Lynde
+30,21,rachel,Mrs. Lynde
+30,21,jane,Jane
+30,21,ruby,Ruby
+30,21,ruby,Ruby
+30,21,jane,Jane
+30,21,jane,Jane
+30,21,rachel,Mrs. Lynde
+30,21,josie,Josie Pye
+30,21,moody,Moody Spurgeon
+30,21,rachel,Mrs. Lynde
+30,21,marilla,Marilla
+30,21,moody,Moody Spurgeon
+30,21,charlie,Charlie Sloane
+30,21,rachel,Mrs. Lynde
+30,22,gilbert,Gilbert Blythe
+30,22,marilla,Marilla
+30,22,anne,Anne
+30,23,gilbert,Gilbert Blythe
+30,23,anne,Anne
+30,24,gilbert,Gilbert
+30,24,anne,Anne
+30,24,gilbert,Gilbert
+30,24,anne,Anne
+30,25,gilbert,Gilbert
+30,25,anne,Anne Shirley
+30,25,anne,Anne Shirley
+30,25,anne,Anne
+30,25,anne,Anne
+30,26,gilbert,Gilbert
+30,26,diana,Diana
+30,26,gilbert,Gilbert
+30,26,anne,Anne
+30,26,charlie,Charlie Sloane
+30,27,anne,Anne
+30,27,mrs_allan,Mrs. Allan
+30,27,anne,Anne
+30,28,anne,Anne
+30,28,gilbert,Gilbert
+30,29,miss_stacy,Miss Stacy
+30,30,miss_stacy,Miss Stacy
+30,30,josie,Josie Pye
+30,31,josie,Josie Pye
+30,31,miss_stacy,Miss Stacy
+30,31,miss_stacy,Miss Stacy
+30,32,miss_stacy,Miss Stacy
+30,33,moody,Moody Spurgeon
+30,33,moody,Moody Spurgeon
+30,34,anne,Anne
+30,34,miss_stacy,Miss Stacy
+30,35,anne,Anne
+30,36,marilla,Marilla
+30,36,marilla,Marilla
+30,36,rachel,Mrs. Lynde
+30,36,ruby,Ruby Gillis
+30,36,mr_barry,Mr. Barry
+30,36,diana,Diana
+30,36,jane,Jane Andrews
+30,36,jane,Jane
+30,37,rachel,Mrs. Lynde
+30,37,marilla,Marilla
+30,37,marilla,Marilla
+30,38,matthew,Matthew
+30,38,marilla,Marilla
+30,38,matthew,Matthew
+30,38,matthew,Matthew
+30,38,rachel,Rachel
+30,39,rachel,Mrs. Rachel
+30,40,rachel,Mrs. Rachel
+30,40,marilla,Marilla
+30,40,anne,Anne
+30,40,rachel,Mrs. Rachel
+30,41,anne,Anne
+30,41,rachel,Mrs. Rachel
+30,41,marilla,Marilla
+30,42,marilla,Marilla
+30,43,rachel,Mrs. Rachel
+30,43,marilla,Marilla Cuthbert
+30,43,marilla,Marilla
+30,43,anne,Anne
+30,43,diana,Diana Barry
+30,43,ruby,Ruby Gillis
+30,43,ruby,Ruby Gillis
+30,43,anne,Anne
+31,0,anne,Anne
+31,0,diana,Diana
+31,0,marilla,Marilla
+31,0,anne,Anne
+31,0,minnie_may,Minnie May
+31,0,anne,Anne
+31,0,marilla,Marilla Cuthbert
+31,2,marilla,Marilla
+31,2,anne,Anne
+31,2,anne,Anne
+31,3,marilla,Marilla
+31,3,mr_allan,Mr. Allan
+31,3,mr_allan,Mr. Allan
+31,3,rachel,Mrs. Lynde
+31,3,marilla,Marilla
+31,3,mr_allan,Mr. Allan
+31,3,marilla,Marilla
+31,3,rachel,Mrs. Lynde
+31,3,rachel,Mrs. Lynde
+31,3,mr_bell,Superintendent Bell
+31,4,marilla,Marilla
+31,4,rachel,Rachel
+31,5,marilla,Marilla
+31,5,anne,Anne
+31,5,mrs_allan,Mrs. Allan
+31,5,miss_stacy,Miss Stacy
+31,5,rachel,Mrs. Lynde
+31,6,marilla,Marilla
+31,7,anne,Anne
+31,7,rachel,Rachel
+31,7,rachel,Rachel
+31,8,anne,Anne
+31,8,marilla,Marilla
+31,8,matthew,Matthew
+31,8,mrs_allan,Mrs. Allan
+31,8,miss_stacy,Miss Stacy
+31,8,marilla,Marilla
+31,8,ruby,Ruby
+31,8,josie,Josie Pye
+31,9,marilla,Marilla
+31,10,miss_stacy,Miss Stacy
+31,10,anne,Anne
+31,10,anne,Anne
+31,10,gilbert,Gilbert Blythe
+31,11,anne,Anne
+31,13,miss_stacy,Miss Stacy
+31,13,rachel,Mrs. Lynde
+31,14,anne,Anne
+31,14,marilla,Marilla
+31,15,anne,Anne
+31,15,marilla,Marilla
+31,16,anne,Anne
+31,16,marilla,Marilla
+31,16,anne,Anne
+31,16,marilla,Marilla
+31,16,anne,Anne
+31,16,diana,Diana
+31,16,marilla,Marilla
+31,16,matthew,Matthew
+31,16,marilla,Marilla
+31,17,anne,Anne
+31,18,matthew,Matthew
+31,18,anne,Anne
+31,19,marilla,Marilla
+31,20,anne,Anne
+31,20,marilla,Marilla
+31,21,anne,Anne
+31,22,anne,Anne
+31,23,marilla,Marilla
+31,23,miss_stacy,Miss Stacy
+31,25,miss_stacy,Miss Stacy
+31,25,miss_stacy,Miss Stacy
+31,26,marilla,Marilla
+31,27,anne,Anne
+31,28,miss_stacy,Miss Stacy
+31,28,jane,Jane
+31,28,ruby,Ruby
+31,28,charlie,Charlie
+31,28,josie,Josie
+31,28,moody,Moody Spurgeon
+31,28,miss_stacy,Miss Stacy
+31,28,marilla,Marilla
+31,29,marilla,Marilla
+31,30,gilbert,Gil
+31,30,jane,Jane Andrews
+31,31,anne,Anne
+31,31,anne,Anne
+32,0,miss_stacy,Miss Stacy
+32,0,anne,Anne
+32,0,diana,Diana
+32,0,miss_stacy,Miss Stacy
+32,0,mr_phillips,Mr. Phillips
+32,0,diana,Diana
+32,2,anne,Anne
+32,3,miss_stacy,Miss Stacy
+32,3,jane,Jane
+32,3,ruby,Ruby
+32,3,anne,Anne
+32,4,diana,Diana
+32,5,anne,Anne
+32,5,rachel,Mrs. Lynde
+32,6,miss_stacy,Miss Stacy
+32,7,josie,Josie Pye
+32,8,diana,Diana
+32,9,miss_stacy,Miss Stacy
+32,9,prissy,Prissy Andrews
+32,9,josephine,Aunt Josephine
+32,11,anne,Anne
+32,12,diana,Diana
+32,13,anne,Anne
+32,13,diana,Diana
+32,14,diana,Diana
+32,14,anne,Anne
+32,14,miss_stacy,Miss Stacy
+32,15,miss_stacy,Miss Stacy
+32,15,jane,Jane
+32,15,ruby,Ruby
+32,15,josie,Josie
+32,15,ruby,Ruby
+32,15,josie,Josie
+32,15,josie,Josie Pye
+32,16,moody,Moody Spurgeon
+32,16,jane,Jane
+32,17,miss_stacy,Miss Stacy
+32,17,jane,Jane
+32,17,jane,Jane
+32,17,jane,Jane
+32,17,diana,Diana
+32,17,marilla,Marilla
+32,18,diana,Diana
+32,19,moody,Moody Spurgeon
+32,19,miss_stacy,Miss Stacy
+32,19,moody,Moody Spurgeon
+32,20,ruby,Ruby
+32,21,diana,Diana
+32,21,rachel,Mrs. Lynde
+32,23,anne,Anne
+32,24,anne,Anne
+32,24,diana,Diana
+32,25,anne,Anne
+32,28,josie,Josie
+32,28,moody,Moody Spurgeon
+32,28,charlie,Charlie
+32,29,diana,Diana
+32,29,gilbert,Gilbert Blythe
+32,31,anne,Anne
+32,31,diana,Diana
+32,31,gilbert,Gilbert Blythe
+32,32,anne,Anne
+32,32,gilbert,Gilbert
+32,32,anne,Anne
+32,32,gilbert,Gilbert
+32,32,jimmy_glover,Jimmy Glover
+32,32,ned_wright,Ned Wright
+32,32,josie,Josie Pye
+32,32,gilbert,Gilbert
+32,33,matthew,Matthew
+32,33,marilla,Marilla
+32,33,matthew,Matthew
+32,33,matthew,Matthew
+32,33,anne,Anne
+32,33,matthew,Matthew
+32,34,anne,Anne
+32,34,jane,Jane
+32,34,ruby,Ruby
+32,34,josie,Josie
+32,34,charlie,Charlie
+32,34,gilbert,Gilbert
+32,34,moody,Moody Spurgeon
+32,35,anne,Anne
+32,36,anne,Anne
+32,36,rachel,Mrs. Lynde
+32,36,matthew,Matthew
+32,36,anne,Anne
+32,37,anne,Anne
+32,37,anne,Anne
+32,37,diana,Diana
+32,38,anne,Anne
+32,38,diana,Diana
+32,39,anne,Anne
+32,39,gilbert,Gilbert
+32,40,diana,Diana
+32,40,anne,Anne
+32,40,anne,Anne
+32,41,anne,Anne
+32,41,diana,Diana
+32,41,anne,Anne
+32,41,moody,Moody Spurgeon
+32,41,jane,Jane
+32,41,ruby,Ruby
+32,41,charlie,Charlie
+32,41,josie,Josie
+32,41,miss_stacy,Miss Stacy
+32,41,anne,Anne
+32,42,anne,Anne
+32,42,diana,Diana
+32,42,matthew,Matthew
+32,43,matthew,Matthew
+32,43,rachel,Mrs. Lynde
+32,43,marilla,Marilla
+32,44,matthew,Matthew
+32,44,anne,Anne
+32,45,matthew,Matthew
+32,46,anne,Anne
+32,46,marilla,Marilla
+32,46,anne,Anne
+32,46,rachel,Mrs. Rachel
+32,47,anne,Anne
+32,48,anne,Anne
+32,48,mrs_allan,Mrs. Allan
+33,0,anne,Anne
+33,0,diana,Diana
+33,1,anne,Anne
+33,2,anne,Anne
+33,2,marilla,Marilla
+33,3,anne,Anne
+33,3,anne,Anne
+33,3,mrs_allan,Mrs. Allan
+33,3,miss_stacy,Miss Stacy
+33,3,anne,Anne
+33,4,anne,Anne
+33,4,bertha_sampson,Bertha Sampson
+33,4,anne,Anne Shirley
+33,5,anne,Anne
+33,5,matthew,Matthew
+33,5,anne,Anne
+33,5,marilla,Marilla
+33,6,anne,Anne
+33,6,diana,Diana
+33,6,jane,Jane Andrews
+33,6,billy_andrews,Billy
+33,7,anne,Anne
+33,8,diana,Diana
+33,9,anne,Anne
+33,9,diana,Diana
+33,9,anne,Anne
+33,9,anne,Anne
+33,10,anne,Anne
+33,10,mrs_allan,Mrs. Allan
+33,11,anne,Anne
+33,11,matthew,Matthew
+33,12,diana,Diana
+33,12,anne,Anne
+33,13,anne,Anne
+33,13,diana,Diana
+33,14,anne,Anne
+33,15,diana,Diana
+33,15,marilla,Marilla
+33,15,marilla,Marilla
+33,16,marilla,Marilla
+33,17,matthew,Matthew
+33,17,matthew,Matthew
+33,17,anne,Anne
+33,17,matthew,Matthew
+33,17,anne,Anne
+33,18,marilla,Marilla
+33,18,anne,Anne
+33,21,anne,Anne
+33,22,diana,Diana
+33,23,anne,Anne
+33,23,diana,Diana
+33,23,diana,Diana
+33,24,diana,Diana
+33,24,anne,Anne
+33,27,anne,Anne
+33,27,matthew,Matthew
+33,27,billy_andrews,Billy
+33,27,jane,Jane
+33,28,billy_andrews,Billy Andrews
+33,28,anne,Anne
+33,28,billy_andrews,Billy
+33,28,anne,Anne
+33,29,anne,Anne
+33,29,billy_andrews,Billy
+33,29,anne,Anne
+33,29,anne,Anne
+33,29,anne,Anne
+33,30,diana,Diana
+33,30,jane,Jane
+33,30,anne,Anne
+33,30,anne,Anne
+33,30,anne,Anne
+33,31,anne,Anne
+33,31,anne,Anne
+33,32,anne,Anne
+33,32,diana,Diana
+33,32,jane,Jane
+33,33,anne,Anne
+33,34,gilbert,Gilbert Blythe
+33,34,anne,Anne
+33,34,gilbert,Gilbert
+33,34,anne,Anne
+33,34,josie,Josie Pye
+33,34,anne,Anne
+33,34,josie,Josie
+33,34,gilbert,Gilbert Blythe
+33,34,anne,Anne
+33,36,anne,Anne
+33,36,matthew,Matthew
+33,37,matthew,Matthew
+33,38,anne,Anne
+33,39,mrs_evans,Mrs. Evans
+33,39,diana,Diana
+33,39,jane,Jane
+33,39,anne,Anne
+33,39,billy_andrews,Billy
+33,39,anne,Anne
+33,41,jane,Jane
+33,41,anne,Anne
+33,41,mrs_evans,Mrs. Evans
+33,42,jane,Jane
+33,42,anne,Anne
+33,42,mrs_evans,Mrs. Evans
+33,43,anne,Anne
+33,43,diana,Diana
+33,43,jane,Jane
+33,43,josie,Josie Pye
+33,43,jane,Jane
+33,43,anne,Anne
+33,44,anne,Anne
+33,45,jane,Jane
+33,46,anne,Anne
+33,46,mrs_evans,Mrs. Evans
+33,46,jane,Jane Andrews
+33,47,jane,Jane
+33,48,anne,Anne
+33,48,anne,Anne
+33,48,matthew,Matthew
+34,0,anne,Anne
+34,0,anne,Anne
+34,0,matthew,Matthew
+34,0,marilla,Marilla
+34,1,anne,Anne
+34,1,jane,Jane
+34,1,ruby,Ruby
+34,1,josie,Josie
+34,1,mrs_allan,Mrs. Allan
+34,1,emily_gillis,Emily Gillis
+34,2,marilla,Marilla
+34,2,anne,Anne
+34,3,anne,Anne
+34,3,matthew,Matthew
+34,3,marilla,Marilla
+34,3,marilla,Marilla
+34,3,anne,Anne
+34,3,marilla,Marilla
+34,4,marilla,Marilla
+34,4,anne,Anne
+34,4,marilla,Marilla
+34,5,marilla,Marilla
+34,5,anne,Anne
+34,6,marilla,Marilla
+34,6,anne,Anne
+34,6,marilla,Marilla
+34,6,marilla,Marilla
+34,6,marilla,Marilla
+34,6,anne,Anne
+34,6,matthew,Matthew
+34,7,anne,Anne
+34,7,marilla,Marilla
+34,7,matthew,Matthew
+34,7,marilla,Marilla
+34,7,anne,Anne
+34,8,matthew,Matthew
+34,9,mrs_spencer,Mrs. Spencer
+34,10,anne,Anne
+34,10,matthew,Matthew
+34,10,diana,Diana
+34,10,marilla,Marilla
+34,10,marilla,Marilla
+34,10,anne,Anne
+34,10,diana,Diana
+34,10,marilla,Marilla
+34,10,marilla,Marilla
+34,11,anne,Anne
+34,11,anne,Anne
+34,11,miss_stacy,Miss Stacy
+34,11,gilbert,Gilbert Blythe
+34,11,jane,Jane
+34,11,ruby,Ruby
+34,11,josie,Josie
+34,11,charlie,Charlie
+34,11,moody,Moody Spurgeon
+34,11,anne,Anne
+34,11,anne,Anne
+34,12,gilbert,Gilbert
+34,12,jane,Jane
+34,12,ruby,Ruby
+34,12,diana,Diana
+34,13,anne,Anne
+34,13,josephine,Miss Josephine Barry
+34,13,josephine,Miss Barry
+34,13,matthew,Matthew
+34,13,marilla,Marilla
+34,13,anne,Anne
+34,14,josephine,Miss Barry
+34,14,anne,Anne
+34,15,anne,Anne
+34,15,diana,Diana
+34,15,anne,Anne
+34,16,matthew,Matthew
+34,16,marilla,Marilla
+34,17,josie,Josie Pye
+34,17,anne,Anne
+34,17,josie,Josie
+34,18,anne,Anne
+34,19,josie,Josie
+34,19,anne,Anne
+34,19,anne,Anne
+34,19,marilla,Marilla
+34,19,frank_stockley,Frank Stockley
+34,20,anne,Anne
+34,20,josie,Josie Pye
+34,20,jane,Jane
+34,20,ruby,Ruby
+34,20,josie,Josie
+34,20,jane,Jane
+34,21,jane,Jane
+34,21,anne,Anne
+34,21,ruby,Ruby
+34,22,ruby,Ruby
+34,22,anne,Anne
+34,23,anne,Anne
+34,24,josie,Josie
+34,24,frank_stockley,Frank Stockley
+34,25,anne,Anne
+34,25,josie,Josie
+34,25,anne,Anne
+34,25,anne,Anne
+34,25,josie,Josie
+34,25,anne,Anne
+34,26,anne,Anne
+34,27,matthew,Matthew
+35,0,anne,Anne
+35,0,diana,Diana
+35,0,anne,Anne
+35,1,gilbert,Gilbert Blythe
+35,1,ruby,Ruby Gillis
+35,1,ruby,Ruby
+35,2,gilbert,Gilbert
+35,2,jane,Jane
+35,2,anne,Anne
+35,2,anne,Anne
+35,2,gilbert,Gilbert
+35,2,gilbert,Gilbert
+35,2,ruby,Ruby Gillis
+35,3,anne,Anne
+35,3,gilbert,Gilbert
+35,3,gilbert,Gilbert
+35,3,anne,Anne
+35,3,gilbert,Gilbert
+35,3,gilbert,Gilbert
+35,3,ruby,Ruby Gillis
+35,3,jane,Jane Andrews
+35,3,gilbert,Gilbert Blythe
+35,3,anne,Anne Shirley
+35,3,frank_stockley,Frank Stockley
+35,3,gilbert,Gilbert
+35,4,anne,Anne
+35,4,stella,Stella Maynard
+35,4,priscilla,Priscilla Grant
+35,4,stella,Stella
+35,4,anne,Anne
+35,5,gilbert,Gilbert Blythe
+35,5,anne,Anne Shirley
+35,6,ruby,Ruby Gillis
+35,6,stella,Stella Maynard
+35,6,anne,Anne Shirley
+35,6,jane,Jane Andrews
+35,6,jane,Jane
+35,6,josie,Josie Pye
+35,6,miss_stacy,Miss Stacy
+35,7,anne,Anne
+35,7,gilbert,Gilbert
+35,7,anne,Anne
+35,7,gilbert,Gilbert
+35,8,anne,Anne
+35,8,josephine,Miss Barry
+35,8,anne,Anne
+35,9,anne,Anne
+35,9,anne,Anne
+35,11,anne,Anne
+35,12,jane,Jane
+35,12,ruby,Ruby
+35,12,josie,Josie
+35,12,anne,Anne
+35,13,jane,Jane
+35,14,josie,Josie Pye
+35,14,anne,Anne
+35,14,frank_stockley,Frank Stockley
+35,14,gilbert,Gilbert Blythe
+35,14,emily_clay,Emily Clay
+35,15,josie,Josie
+35,15,anne,Anne
+35,16,jane,Jane
+35,16,ruby,Ruby
+35,17,jane,Jane
+35,17,josie,Josie
+35,17,anne,Anne
+36,0,anne,Anne
+36,0,jane,Jane
+36,0,jane,Jane
+36,0,jane,Jane
+36,0,anne,Anne
+36,1,jane,Jane
+36,2,anne,Anne
+36,2,emily_clay,Emily Clay
+36,2,jane,Jane
+36,2,jane,Jane
+36,3,jane,Jane
+36,3,gilbert,Gilbert Blythe
+36,4,anne,Anne
+36,4,gilbert,Gilbert
+36,4,matthew,Matthew
+36,7,anne,Miss Shirley
+36,8,anne,Anne
+36,8,jane,Jane
+36,8,anne,Anne
+36,9,anne,Anne
+36,9,jane,Jane
+36,10,matthew,Matthew
+36,10,marilla,Marilla
+36,12,matthew,Matthew
+36,12,marilla,Marilla
+36,13,marilla,Marilla
+36,13,matthew,Matthew
+36,13,anne,Anne
+36,14,marilla,Marilla
+36,14,matthew,Matthew Cuthbert
+36,15,josephine,Miss Barry
+36,15,marilla,Marilla
+36,16,anne,Anne
+36,17,anne,Anne
+36,17,matthew,Matthew
+36,17,marilla,Marilla
+36,17,diana,Diana
+36,17,marilla,Marilla
+36,17,anne,Anne
+36,18,diana,Diana
+36,18,diana,Diana
+36,19,stella,Stella Maynard
+36,19,diana,Diana
+36,19,josie,Josie Pye
+36,19,josie,Josie
+36,20,anne,Anne
+36,20,diana,Diana
+36,21,stella,Stella Maynard
+36,21,diana,Diana
+36,22,anne,Anne
+36,23,jane,Jane
+36,23,ruby,Ruby
+36,23,moody,Moody Spurgeon
+36,23,josie,Josie Pye
+36,24,jane,Jane
+36,24,diana,Diana
+36,24,gilbert,Gilbert Blythe
+36,25,anne,Anne
+36,25,gilbert,Gilbert
+36,26,anne,Anne
+36,26,matthew,Matthew
+36,27,marilla,Marilla
+36,27,matthew,Matthew
+36,28,marilla,Marilla
+36,29,anne,Anne
+36,29,marilla,Marilla
+36,30,marilla,Marilla
+36,31,marilla,Marilla
+36,32,anne,Anne
+36,32,rachel,Mrs. Lynde
+36,32,rachel,Rachel
+36,32,anne,Anne
+36,33,anne,Anne
+36,34,rachel,Rachel
+36,34,matthew,Matthew
+36,34,matthew,Matthew
+36,34,matthew,Matthew
+36,35,anne,Anne
+36,36,rachel,Rachel
+36,36,matthew,Matthew
+36,37,anne,Anne
+36,37,anne,Anne
+36,37,mrs_allan,Mrs. Allan
+36,37,matthew,Matthew
+36,37,matthew,Matthew
+36,37,anne,Anne
+36,38,matthew,Matthew
+36,39,matthew,Matthew
+36,39,anne,Anne
+36,40,anne,Anne
+36,41,anne,Anne
+36,41,matthew,Matthew
+36,42,anne,Anne
+36,42,anne,Anne
+37,0,matthew,Matthew
+37,0,matthew,Matthew
+37,0,matthew,Matthew
+37,1,marilla,Marilla
+37,1,anne,Anne
+37,1,anne,Anne
+37,1,matthew,Matthew
+37,1,anne,Anne
+37,1,marilla,Marilla
+37,1,matthew,Matthew
+37,2,marilla,Marilla
+37,2,anne,Anne
+37,3,mrs_barry,Mrs. Barry
+37,3,rachel,Mrs. Lynde
+37,3,anne,Anne
+37,3,marilla,Marilla
+37,3,matthew,Matthew
+37,4,rachel,Mrs. Lynde
+37,5,marilla,Marilla
+37,6,rachel,Mrs. Lynde
+37,6,matthew,Matthew
+37,6,anne,Anne
+37,8,anne,Anne
+37,9,matthew,Matthew
+37,10,matthew,Matthew Cuthbert
+37,11,matthew,Matthew Cuthbert
+37,11,matthew,Matthew
+37,11,anne,Anne
+37,12,rachel,Mrs. Lynde
+37,12,diana,Diana
+37,12,anne,Anne
+37,13,anne,Anne
+37,14,diana,Diana
+37,14,anne,Anne
+37,14,matthew,Matthew
+37,15,diana,Diana
+37,15,marilla,Marilla
+37,15,anne,Anne
+37,15,anne,Anne
+37,16,anne,Anne
+37,16,matthew,Matthew
+37,16,matthew,Matthew
+37,17,matthew,Matthew
+37,17,anne,Anne
+37,17,marilla,Marilla
+37,19,marilla,Marilla
+37,19,anne,Anne
+37,19,diana,Diana
+37,19,marilla,Marilla
+37,20,anne,Anne
+37,20,anne,Anne
+37,20,matthew,Matthew
+37,21,matthew,Matthew Cuthbert
+37,21,anne,Anne
+37,21,matthew,Matthew
+37,21,diana,Diana
+37,21,diana,Diana
+37,22,matthew,Matthew
+37,22,mrs_allan,Mrs. Allan
+37,22,mrs_allan,Mrs. Allan
+37,22,diana,Diana
+37,23,matthew,Matthew
+37,23,mrs_allan,Mrs. Allan
+37,24,matthew,Matthew
+37,24,anne,Anne
+37,24,matthew,Matthew
+37,24,marilla,Marilla
+37,25,mrs_allan,Mrs. Allan
+37,26,anne,Anne
+37,26,marilla,Marilla
+37,26,anne,Anne
+37,27,anne,Anne
+37,28,marilla,Marilla
+37,29,diana,Diana
+37,30,marilla,Marilla
+37,31,anne,Anne
+37,32,anne,Anne
+37,32,josie,Josie Pye
+37,32,marilla,Marilla
+37,32,josie,Josie Pye
+37,32,josie,Josie Pye
+37,33,josie,Josie
+37,33,marilla,Marilla
+37,33,josie,Josie
+37,34,moody,Moody Spurgeon
+37,34,charlie,Charlie Sloane
+37,34,jane,Jane
+37,34,ruby,Ruby
+37,34,jane,Jane
+37,34,ruby,Ruby
+37,35,gilbert,Gilbert Blythe
+37,37,marilla,Marilla
+37,37,john_blythe,John Blythe
+37,38,anne,Anne
+37,39,marilla,Marilla
+37,41,anne,Anne
+37,42,gilbert,Gilbert
+38,0,marilla,Marilla
+38,0,anne,Anne
+38,0,diana,Diana
+38,0,marilla,Marilla
+38,0,anne,Anne
+38,0,marilla,Marilla
+38,1,marilla,Marilla
+38,2,marilla,Marilla
+38,3,anne,Anne
+38,4,anne,Anne
+38,5,anne,Anne
+38,6,marilla,Marilla
+38,7,marilla,Marilla
+38,8,marilla,Marilla
+38,8,anne,Anne
+38,8,anne,Anne
+38,8,anne,Anne
+38,9,marilla,Marilla
+38,9,anne,Anne
+38,9,john_sadler,John Sadler
+38,9,anne,Anne
+38,9,marilla,Marilla
+38,10,john_sadler,Mr. Sadler
+38,10,marilla,Marilla
+38,11,marilla,Marilla
+38,11,anne,Anne
+38,13,anne,Anne
+38,13,marilla,Marilla
+38,14,anne,Anne
+38,14,matthew,Matthew
+38,14,rachel,Mrs. Lynde
+38,14,anne,Anne
+38,15,marilla,Marilla
+38,16,anne,Anne
+38,17,anne,Anne
+38,18,marilla,Marilla
+38,19,marilla,Marilla
+38,19,anne,Anne
+38,20,marilla,Marilla
+38,20,mr_barry,Mr. Barry
+38,20,gilbert,Gilbert Blythe
+38,20,marilla,Marilla
+38,21,marilla,Marilla
+38,22,anne,Anne
+38,23,anne,Anne
+38,23,marilla,Marilla
+38,25,marilla,Marilla
+38,25,marilla,Marilla
+38,26,marilla,Marilla
+38,27,rachel,Mrs. Lynde
+38,27,anne,Anne
+38,27,marilla,Marilla
+38,28,marilla,Marilla
+38,28,anne,Anne
+38,29,anne,Anne Shirley
+38,29,marilla,Marilla
+38,29,mrs_allan,Mrs. Allan
+38,29,anne,Anne
+38,29,rachel,Mrs. Lynde
+38,29,anne,Anne
+38,29,marilla,Marilla
+38,30,rachel,Mrs. Rachel
+38,31,marilla,Marilla
+38,31,anne,Anne
+38,32,rachel,Mrs. Lynde
+38,32,anne,Anne
+38,33,rachel,Mrs. Lynde
+38,34,anne,Anne Shirley
+38,37,rachel,Mrs. Lynde
+38,37,anne,Anne
+38,37,gilbert,Gilbert Blythe
+38,38,gilbert,Gilbert
+38,38,marilla,Marilla
+38,39,anne,Anne
+38,39,gilbert,Gilbert
+38,40,josie,Josie
+38,41,diana,Diana
+38,41,anne,Anne
+38,42,anne,Anne
+38,42,rachel,Mrs. Lynde
+38,44,marilla,Marilla
+38,45,marilla,Marilla
+38,45,rachel,Mrs. Lynde
+38,46,marilla,Marilla Cuthbert
+38,47,anne,Anne
+38,47,matthew,Matthew
+38,47,anne,Anne
+38,49,gilbert,Gilbert
+38,49,anne,Anne
+38,49,anne,Anne
+38,50,gilbert,Gilbert
+38,51,gilbert,Gilbert
+38,52,anne,Anne
+38,53,anne,Anne
+38,55,gilbert,Gilbert
+38,55,anne,Anne
+38,56,marilla,Marilla
+38,56,anne,Anne
+38,57,anne,Anne
+38,58,gilbert,Gilbert Blythe
+38,58,anne,Anne
+38,59,gilbert,Gilbert Blythe
+38,59,marilla,Marilla
+38,60,marilla,Marilla
+38,61,anne,Anne
+38,61,diana,Diana
+38,62,anne,Anne
+38,63,anne,Anne

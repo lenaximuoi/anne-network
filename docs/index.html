@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Avonlea as a network</title>
+<meta name="claude:search" content="An interactive character network of the 1908 novel Anne of Green Gables, built from the full text. Readers scrub through the chapters, colour characters by social sphere or gender, remove the protagonist, and read the passages behind each tie. Charts compare the novel with network studies of the Iliad, Beowulf and the Táin. A digital humanities portfolio piece in the style of a newspaper data story.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#151a17);--ink:light-dark(#18211c,#e9ece9);--mute:light-dark(#56605a,#a3aca6);--line:light-dark(#dde3df,#2c3530);--panel:light-dark(#f3f6f4,#1c231f);--gable:light-dark(#1d4a35,#10291d);--clay:light-dark(#a8402a,#ec8b6f);--s1:light-dark(#257de0,#338ced);--s2:light-dark(#f47230,#e76624);--s3:light-dark(#00b894,#00a888);--s0:light-dark(#9aa39e,#6b746f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Lora,Georgia,serif;font-weight:600;line-height:1.08;margin:0 0 .4em}
+h2{font-size:clamp(24px,3vw,34px)}
+.band{padding-block:clamp(28px,4vw,56px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+p{max-width:68ch;margin:0 0 .9em}
+em.k{font-style:normal;color:var(--clay);font-weight:600}
+.scroll{overflow-x:auto}
+button,select,input{font:inherit;font-size:16px;color:inherit}
+:focus-visible{outline:3px solid var(--clay);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<style>
+#top{background:var(--gable);color:#f4f7f5}
+#top h1{font-size:clamp(32px,5vw,52px);max-width:20ch}
+#top .lede{font-size:clamp(17px,1.6vw,20px);color:#d5e2da;max-width:62ch}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:20px;margin-top:24px}
+.figs div{border-top:1px solid #5f8a74;padding-top:10px}
+.figs b{display:block;font:600 clamp(30px,4vw,44px)/1 Lora,Georgia,serif;color:#fff}
+.figs span{color:#d5e2da;font-size:15px}
+.nav{display:flex;gap:18px;flex-wrap:wrap;margin-top:26px;font-size:15px}
+.nav a{color:#f4f7f5}
+</style>
+<header id="top" class="band"><div class="wrap">
+<h1>Anne’s Avonlea is a gathered community, not a hero’s orbit</h1>
+<p class="lede">I turned all 38 chapters of L. M. Montgomery’s <i>Anne of Green Gables</i> (1908) into a network of 74 named characters and 439 ties. Then I measured it the way Mac Carron &amp; Kenna (2012) measured the <i>Iliad</i>, <i>Beowulf</i> and the <i>Táin</i>. It is a small world, like theirs. Unlike a hero epic, though, it barely depends on its protagonist.</p>
+<div class="figs">
+<div><b>95.9%</b><span>of the other characters stay in one connected network when Anne is removed (Beowulf’s network is only 67.5% connected even with its hero)</span></div>
+<div><b>31% → 14%</b><span>share of all ties that involve Anne, from its peak in chapter 12 to the end of the book</span></div>
+<div><b>r = −0.40</b><span>degree assortativity: well-connected talkers link to many minor characters, as in fiction rather than in real social networks</span></div>
+</div>
+<nav class="nav scroll"><a href="#net">Network</a><a href="#growth">Chapter by chapter</a><a href="#epics">Against the epics</a><a href="#core">The core</a><a href="#talk">Talk</a><a href="#women">Women</a><a href="#method">Method</a></nav>
+</div></header>
+
+<style>
+#net{background:var(--bg)}
+.ctl{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;margin-bottom:12px}
+.ctl label{display:flex;gap:8px;align-items:center;font-size:15px;color:var(--mute)}
+.ctl select{min-height:44px;padding:0 10px;border:1px solid var(--line);border-radius:6px;background:var(--bg)}
+.ctl input[type=range]{width:min(320px,60vw);accent-color:var(--clay);min-height:44px}
+.ctl input[type=checkbox]{width:20px;height:20px;accent-color:var(--clay)}
+#chlabel{color:var(--ink);font-weight:600}
+.netgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,320px);gap:20px}
+@media(max-width:860px){.netgrid{grid-template-columns:minmax(0,1fr)}}
+#graph{width:100%;height:min(72vh,640px);min-height:420px;background:var(--panel);border-radius:10px;display:block;touch-action:none}
+#graph text{font-size:13px;font-weight:600;fill:var(--ink);paint-order:stroke;stroke:var(--panel);stroke-width:3px;pointer-events:none}
+.legend{display:flex;flex-wrap:wrap;gap:14px;font-size:14px;color:var(--mute);margin-top:8px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:middle}
+aside#info{background:var(--panel);border-radius:10px;padding:16px;font-size:15px;max-height:min(72vh,640px);overflow:auto}
+aside#info h3{font:600 22px/1.15 Lora,Georgia,serif;margin:0 0 4px}
+aside#info .m{color:var(--mute);margin-bottom:10px}
+aside#info ol{padding-left:20px;margin:6px 0}
+aside#info li button{background:none;border:0;padding:4px 0;text-align:left;cursor:pointer;color:var(--ink);text-decoration:underline;text-decoration-color:var(--line);min-height:32px}
+blockquote{margin:10px 0;padding:8px 12px;border-left:3px solid var(--clay);background:var(--bg);font-size:14px}
+blockquote small{display:block;color:var(--mute);margin-bottom:4px}
+.tip{position:fixed;pointer-events:none;background:var(--ink);color:var(--bg);padding:6px 9px;border-radius:6px;font-size:14px;opacity:0;z-index:5}
+.tip b{font-size:16px}
+</style>
+<section id="net" class="band"><div class="wrap">
+<h2>Avonlea, tie by tie</h2>
+<p>Two characters are linked when the novel names them in the same paragraph. Line thickness shows how many paragraphs they share across the whole book. Move the slider to watch the network build up chapter by chapter, or remove Anne to see what holds together without her. Click a character to read the passages behind their ties.</p>
+<div class="ctl">
+<label for="ch">Up to chapter <input id="ch" type="range" min="1" max="38" value="38"></label><span id="chlabel">38 · The Bend in the Road</span>
+<label for="colour">Colour by <select id="colour"><option value="sphere">social sphere</option><option value="gender">gender</option></select></label>
+<label for="minw">Ties <select id="minw"><option value="1">all (1+ shared paragraph)</option><option value="2">repeated (2+)</option><option value="5">strong (5+)</option></select></label>
+<label for="noanne"><input id="noanne" type="checkbox"> Remove Anne</label>
+</div>
+<div class="netgrid">
+<div><svg id="graph" role="img" aria-label="Force-directed network of Anne of Green Gables characters"></svg><div class="legend" id="legend"></div></div>
+<aside id="info" aria-live="polite"><h3>Pick a character</h3><p class="m">Click any circle. Circle size shows how many people that character is tied to.</p><p>Hint: try <button id="hintDiana" style="background:none;border:0;padding:0;color:var(--clay);text-decoration:underline;cursor:pointer">Diana Barry</button>. She is tied to 47 characters, more than Marilla (45).</p></aside>
+</div>
+<details style="margin-top:16px"><summary>Character table (all 74)</summary><div class="scroll"><table class="stack" id="ctable" style="border-collapse:collapse;width:100%;font-size:15px"><thead><tr><th align="left">Character</th><th align="left">Sphere</th><th align="right">Ties</th><th align="right">Shared paragraphs</th><th align="right">Betweenness</th><th align="right">First chapter</th></tr></thead><tbody></tbody></table></div></details>
+</div></section>
+
+<style>
+.alt{background:var(--panel)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:32px;align-items:start}
+@media(max-width:860px){.two{grid-template-columns:minmax(0,1fr)}}
+svg.chart{width:100%;height:300px;display:block;overflow:visible}
+svg.chart text{font-size:13px;fill:var(--mute)}
+svg.chart .lab{fill:var(--ink);font-weight:600}
+</style>
+<section id="growth" class="band alt"><div class="wrap two">
+<div>
+<h2>Anne arrives in a community that is already talking</h2>
+<p>In the first two chapters Anne has no ties at all. Matthew meets her at the station in chapter 2, but the text calls her only “the child” until chapter 3. Rachel Lynde, Marilla and Matthew already form a network of gossip and errands. Anne’s share of ties rises as she makes her place, peaking at <em class="k">31% in chapter 12</em> (“A Solemn Vow and Promise,” her pact with Diana). It then falls steadily to 14% once school, church and the Queen’s class fill in around her.</p>
+<p>The second line asks a harder question: with Anne taken out, what share of everyone else still forms one connected group? It climbs from 82% in chapter 5 to 95% by chapter 15, when Anne starts school. The community’s ties stop running through her.</p>
+</div>
+<svg class="chart" id="gchart" aria-label="Line chart of Anne's share of ties and connectivity without Anne by chapter"></svg>
+</div></section>
+
+<style>
+.metric{margin-bottom:22px}
+.metric h3{font:600 17px/1.3 "Source Sans 3",sans-serif;margin:0 0 6px}
+.metric .note{font-size:14px;color:var(--mute);margin:4px 0 0}
+.row{display:grid;grid-template-columns:110px minmax(0,1fr) 64px;gap:10px;align-items:center;font-size:15px;min-height:28px}
+.track{height:14px;position:relative}
+.bar{height:14px;border-radius:0 4px 4px 0;background:var(--s0)}
+.row.me .bar{background:var(--clay)}
+.row.me{font-weight:600}
+.zero{position:absolute;top:-4px;bottom:-4px;width:1px;background:var(--mute)}
+.mgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:12px 40px}
+</style>
+<section id="epics" class="band"><div class="wrap">
+<h2>Against the epics: the same small world, a different shape</h2>
+<p>Mac Carron &amp; Kenna call a network a <b>small world</b> when its average path length ℓ is close to that of a random network with the same size and density, while its clustering C is far higher. All four narratives meet that test. The differences lie elsewhere.</p>
+<div class="mgrid" id="metrics"></div>
+<p style="font-size:15px;color:var(--mute)">Epic figures are from Mac Carron &amp; Kenna (2012), Table 1 (all links). Random baselines use their formulas: ℓ<sub>rand</sub> = ln N / ln ⟨k⟩ and C<sub>rand</sub> = ⟨k⟩/N. My simulated random graphs agree (ℓ 1.96, C 0.16). Caution: the networks differ in size, and my edge rule (sharing a paragraph) is broader than theirs (direct interaction or knowing each other), so compare the patterns, not the decimals.</p>
+</div></section>
+
+<section id="core" class="band alt"><div class="wrap two">
+<div>
+<h2>The network depends on a core of a dozen, not on one hero</h2>
+<p>Taking out Anne alone disconnects only three characters: her dead parents, Walter and Bertha Shirley, and Bertha Sampson. Taking out the best-connected characters one at a time is a different story. Removing the top <em class="k">15</em> leaves only 46% of the network connected. Removing 15 characters at random still leaves 78%.</p>
+<p>So the network depends on a hub, but the hub is collective: Anne, Diana, Marilla, Ruby, Jane, Rachel Lynde, Josie, Gilbert, Matthew. In Le Guin’s terms, the story is a carrier bag. It holds a whole community rather than following one spear-carrier.</p>
+</div>
+<svg class="chart" id="rchart" aria-label="Line chart of network connectivity under targeted versus random removal"></svg>
+</div></section>
+
+<section id="talk" class="band"><div class="wrap two">
+<div>
+<h2>Most peripheral ties are made of talk</h2>
+<p>Why is the network so strongly <b>disassortative</b> (r = −0.40, still −0.34 without Anne)? Because most minor characters reach the network through someone talking about them. Anne reports that Tillie Boulter says the schoolmaster is “dead gone” on Prissy Andrews. Of the ties between peripheral characters, <em class="k">75%</em> appear only in paragraphs that contain quoted speech. Among the core, it is 29%.</p>
+<p>Avonlea is a community that narrates itself. That fits Mac Carron &amp; Kenna’s rule that characters who “speak about one another” are linked. It is also a warning: my network is partly a gossip network.</p>
+</div>
+<div id="dbars" style="padding-top:8px"></div>
+</div></section>
+
+<section id="women" class="band alt"><div class="wrap two">
+<div>
+<h2>Women hold the centre, but they are not segregated</h2>
+<p>Seven of the eight best-connected characters are women, and 62% of all characters are. Ties between two women make up 51% of ties, against 38% if ties ignored gender, and 65% of all shared paragraphs. Yet gender assortativity is about zero (−0.03). Women are not mainly linked to other women. They simply have more ties. Even without Anne, 48% of ties are woman–woman.</p>
+<p>This counts the book’s own binary pronouns and honorifics. It says nothing about the characters beyond the text.</p>
+</div>
+<div id="gbars" style="padding-top:8px"></div>
+</div></section>
+
+<style>
+#method table{border-collapse:collapse;width:100%;font-size:15px}
+#method th,#method td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:right}
+#method th:first-child,#method td:first-child{text-align:left}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:14px;margin:18px 0 26px}
+.steps div{background:var(--panel);border-radius:10px;padding:14px}
+.steps b{display:block;font-family:Lora,Georgia,serif;font-size:18px;margin-bottom:4px}
+.steps span{font-size:15px;color:var(--mute)}
+#method ul{max-width:72ch;padding-left:20px}
+#method li{margin-bottom:8px}
+</style>
+<section id="method" class="band"><div class="wrap">
+<h2>How it was built, and what it cannot see</h2>
+<div class="steps">
+<div><b>Text</b><span>John O’Hanley’s proof-corrected transcription of the 1908 first edition (CC0). 38 chapters, 1,799 paragraphs.</span></div>
+<div><b>Characters</b><span>A hand-curated dictionary of 75 named people and 130 aliases, matched longest-first: “Miss Barry” is Diana’s great-aunt, and “Mr. Cuthbert” is Matthew.</span></div>
+<div><b>Ties</b><span>A pair is linked if both are named in the same paragraph. Weight is the number of paragraphs they share. Possessives naming places (“Mr. Bell’s woods”) are skipped.</span></div>
+<div><b>Metrics</b><span>NetworkX in Python: path length, clustering, assortativity, robustness and Louvain communities. Fixed seeds make every number reproducible.</span></div>
+</div>
+<h3 style="font:600 20px Lora,Georgia,serif">Do the conclusions survive a different definition of a tie?</h3>
+<div class="scroll"><table class="stack" id="defs"><thead><tr><th>Tie definition</th><th>N</th><th>⟨k⟩</th><th>ℓ / ℓ<sub>rand</sub></th><th>C / C<sub>rand</sub></th><th>Connected</th><th>r</th></tr></thead><tbody></tbody></table></div>
+<p style="font-size:15px;color:var(--mute);margin-top:8px">Density changes threefold, but every version is a small world, fully connected, and disassortative.</p>
+<ul>
+<li><b>Validation.</b> I read the passages behind 40 randomly sampled ties. 20 were real interactions, 18 were only co-mentions (usually Anne listing classmates in a monologue), and 2 were errors. Both errors are now fixed: a place-name possessive, and “Mrs. Superintendent Bell” being read as her husband. Ties shared in 2+ paragraphs were real interactions 65% of the time, against 35% for one-off ties.</li>
+<li><b>Pronouns are invisible.</b> No coreference resolution is done, so “she” never makes a tie. This undercounts quiet scenes between two people.</li>
+<li><b>Unnamed people are missing.</b> The stationmaster at Bright River and the doctor from Spencervale are not nodes. Neither are Anne’s imaginary friends (Katie Maurice and Violetta), which is a choice about whose reality counts.</li>
+<li><b>All ties are treated alike.</b> Anne breaking a slate over Gilbert’s head counts the same as Anne and Diana’s vow. Mac Carron &amp; Kenna separated friendly from hostile links. Doing that here would need hand-coding.</li>
+<li><b>The narrator’s view.</b> The book is told mostly from Anne’s side, so every tie is filtered through what Montgomery chose to show.</li>
+</ul>
+<p style="font-size:15px;color:var(--mute)">Sources: Mac Carron, P. &amp; Kenna, R. (2012), “Universal properties of mythological networks,” <i>EPL</i> 99, 28002. Le Guin, U. K. (1986), “The Carrier Bag Theory of Fiction.” Text: L. M. Montgomery, <i>Anne of Green Gables</i> (L. C. Page, 1908), transcription by John O’Hanley, <a href="https://github.com/johanley/anne-of-green-gables-editions">github.com/johanley/anne-of-green-gables-editions</a>. Built by Na Le for the Minerva Digital Humanities tutorial, December 2026.</p>
+</div></section>
+
+<div class="tip" id="tip"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js"></script>
+<script>
+{
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const tip = $("#tip");
+const showTip = (e, html) => { tip.innerHTML = html; tip.style.opacity = 1; tip.style.left = Math.min(e.clientX + 14, innerWidth - 240) + "px"; tip.style.top = (e.clientY + 14) + "px"; };
+const hideTip = () => tip.style.opacity = 0;
+const SPHERE = {"Green Gables":"Home","Barry family":"Home","School":"School","Queen's":"School","Avonlea adults":"Community","Church":"Community","Before Avonlea":"Before Avonlea"};
+const SC = {Home:"var(--s1)", School:"var(--s2)", Community:"var(--s3)", "Before Avonlea":"var(--s0)"};
+const GC = {F:"var(--s1)", M:"var(--s2)"};
+const GN = {F:"Women and girls", M:"Men and boys"};
+
+fetch("graph.json").then(r => r.json()).then(D => {
+  const byId = Object.fromEntries(D.nodes.map(n => [n.id, n]));
+  const title = c => c + " · " + D.chapters[c];
+
+  // ---------- network
+  const svg = d3.select("#graph");
+  const gL = svg.append("g"), gN = svg.append("g"), gT = svg.append("g");
+  let W = 800, H = 600, selected = null;
+  const nodes = D.nodes.map(n => ({...n}));
+  const links = D.links.map(l => ({...l}));
+  const sim = d3.forceSimulation(nodes)
+    .force("link", d3.forceLink(links).id(d => d.id).distance(l => 95 - Math.min(50, l.weight * 2)).strength(l => Math.min(1, 0.15 + l.weight / 40)))
+    .force("charge", d3.forceManyBody().strength(-320).distanceMax(500))
+    .force("collide", d3.forceCollide(d => r(d) + (d.degree >= 28 ? 16 : 2)))
+    .force("x", d3.forceX(0).strength(0.05)).force("y", d3.forceY(0).strength(0.07)).force("center", d3.forceCenter(0, 0))
+    .on("tick", tick);
+  function r(d) { return 4 + Math.sqrt(d.degree) * 1.9; }
+  const colourOf = d => $("#colour").value === "gender" ? GC[d.gender] : SC[SPHERE[d.group]];
+
+  function visible() {
+    const ch = +$("#ch").value, mw = +$("#minw").value, no = $("#noanne").checked;
+    const L = links.filter(l => l.first <= ch && l.weight >= mw && !(no && (l.source.id === "anne" || l.target.id === "anne" || l.source === "anne" || l.target === "anne")));
+    const ids = new Set(); L.forEach(l => { ids.add(l.source.id || l.source); ids.add(l.target.id || l.target); });
+    const N = nodes.filter(n => ids.has(n.id));
+    return {N, L};
+  }
+  function render() {
+    const {N, L} = visible();
+    const ls = gL.selectAll("line").data(L, l => (l.source.id || l.source) + "-" + (l.target.id || l.target));
+    ls.exit().remove();
+    ls.enter().append("line").attr("stroke", "var(--mute)")
+      .merge(gL.selectAll("line"))
+      .attr("stroke-width", l => Math.max(0.6, Math.sqrt(l.weight) * 0.7))
+      .attr("stroke-opacity", l => selected ? (l.source.id === selected || l.target.id === selected ? 0.8 : 0.06) : 0.22);
+    const ns = gN.selectAll("circle").data(N, d => d.id);
+    ns.exit().remove();
+    ns.enter().append("circle").attr("stroke", "var(--panel)").attr("stroke-width", 2).attr("tabindex", 0).attr("role", "button")
+      .attr("aria-label", d => d.name).style("cursor", "pointer")
+      .on("pointermove", (e, d) => showTip(e, `<b>${d.degree}</b> ties · ${esc(d.name)}`)).on("pointerleave", hideTip)
+      .on("click", (e, d) => select(d.id)).on("keydown", (e, d) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); select(d.id); } })
+      .call(d3.drag().on("start", (e, d) => { if (!e.active) sim.alphaTarget(0.2).restart(); d.fx = d.x; d.fy = d.y; })
+        .on("drag", (e, d) => { d.fx = e.x; d.fy = e.y; }).on("end", (e, d) => { if (!e.active) sim.alphaTarget(0); d.fx = null; d.fy = null; }))
+      .merge(gN.selectAll("circle"))
+      .attr("r", r).attr("fill", colourOf)
+      .attr("opacity", d => !selected || d.id === selected || L.some(l => (l.source.id === selected && l.target.id === d.id) || (l.target.id === selected && l.source.id === d.id)) ? 1 : 0.25);
+    const ts = gT.selectAll("text").data(N.filter(d => d.degree >= 28 || d.id === selected), d => d.id);
+    ts.exit().remove();
+    ts.enter().append("text").merge(gT.selectAll("text")).text(d => d.name.replace(/ \(.*\)/, "")).attr("dy", d => -r(d) - 4).attr("text-anchor", "middle");
+    sim.nodes(N); sim.force("link").links(L); sim.alpha(0.5).restart();
+    legend();
+  }
+  function tick() {
+    gL.selectAll("line").attr("x1", l => l.source.x).attr("y1", l => l.source.y).attr("x2", l => l.target.x).attr("y2", l => l.target.y);
+    gN.selectAll("circle").attr("cx", d => d.x = Math.max(-W/2 + 10, Math.min(W/2 - 10, d.x))).attr("cy", d => d.y = Math.max(-H/2 + 16, Math.min(H/2 - 10, d.y)));
+    gT.selectAll("text").attr("x", d => d.x).attr("y", d => d.y);
+  }
+  function legend() {
+    const g = $("#colour").value === "gender";
+    const items = g ? Object.keys(GC).map(k => [GN[k], GC[k]]) : Object.keys(SC).map(k => [k, SC[k]]);
+    $("#legend").innerHTML = items.map(([k, c]) => `<span><i style="background:${c}"></i>${esc(k)}</span>`).join("") +
+      (g ? "" : `<span>Home = Green Gables and the Barrys · School includes Queen’s · Community = church and Avonlea adults</span>`);
+  }
+  function size() { const b = $("#graph").getBoundingClientRect(); W = b.width; H = b.height; svg.attr("viewBox", [-W/2, -H/2, W, H]); sim.alpha(0.3).restart(); }
+  const ro = new ResizeObserver(size); ro.observe($("#graph"));
+
+  function select(id) {
+    selected = id; const d = byId[id];
+    const ties = D.links.filter(l => l.source === id || l.target === id).map(l => ({o: byId[l.source === id ? l.target : l.source], l})).sort((a, b) => b.l.weight - a.l.weight);
+    $("#info").innerHTML = `<h3>${esc(d.name)}</h3><p class="m">${esc(SPHERE[d.group])} · first named in chapter ${d.first} · ${d.mentions} mentions<br>${d.degree} ties · ${d.strength} shared paragraphs · betweenness ${d.betweenness}</p>
+      <div>Strongest ties (click to read):</div><ol>${ties.slice(0, 12).map((t, i) => `<li><button data-i="${i}">${esc(t.o.name)}</button> <span style="color:var(--mute)">${t.l.weight}</span></li>`).join("")}</ol><div id="ev"></div>`;
+    $("#info").querySelectorAll("button[data-i]").forEach(b => b.onclick = () => ev(ties[+b.dataset.i], d));
+    if (ties[0]) ev(ties[0], d);
+    render();
+  }
+  function ev(t, d) {
+    $("#ev").innerHTML = `<p style="margin:10px 0 0"><b>${esc(d.name)} – ${esc(t.o.name)}</b>, ${t.l.weight} shared paragraph${t.l.weight > 1 ? "s" : ""}. First passages:</p>` +
+      t.l.evidence.map(e => `<blockquote><small>${esc(title(e.ch))}</small>${esc(e.text)}…</blockquote>`).join("");
+  }
+  $("#hintDiana").onclick = () => select("diana");
+  $("#ch").oninput = () => { $("#chlabel").textContent = title(+$("#ch").value); render(); };
+  ["#colour", "#minw", "#noanne"].forEach(s => $(s).onchange = render);
+  svg.on("click", e => { if (e.target.tagName === "svg") { selected = null; render(); } });
+  render();
+
+  // character table
+  $("#ctable tbody").innerHTML = [...D.nodes].sort((a, b) => b.degree - a.degree).map(n =>
+    `<tr><td>${esc(n.name)}</td><td>${esc(SPHERE[n.group])}</td><td align="right">${n.degree}</td><td align="right">${n.strength}</td><td align="right">${n.betweenness}</td><td align="right">${n.first}</td></tr>`).join("");
+
+  // ---------- line chart helper
+  function lineChart(sel, rows, xKey, series, xLabel, yMax = 1) {
+    const el = $(sel);
+    const draw = () => {
+      const w = el.clientWidth, h = 300, m = {t: 16, r: 150, b: 40, l: 42};
+      const x = d3.scaleLinear().domain(d3.extent(rows, d => d[xKey])).range([m.l, w - m.r]);
+      const y = d3.scaleLinear().domain([0, yMax]).range([h - m.b, m.t]);
+      const s = d3.select(el); s.selectAll("*").remove(); s.attr("viewBox", [0, 0, w, h]);
+      s.append("g").selectAll("line").data(y.ticks(4)).join("line").attr("x1", m.l).attr("x2", w - m.r).attr("y1", y).attr("y2", y).attr("stroke", "var(--line)");
+      s.append("g").selectAll("text").data(y.ticks(4)).join("text").attr("x", m.l - 6).attr("y", d => y(d) + 4).attr("text-anchor", "end").text(d => Math.round(d * 100) + "%");
+      s.append("g").selectAll("text").data(x.ticks(6)).join("text").attr("x", x).attr("y", h - m.b + 18).attr("text-anchor", "middle").text(d => d);
+      s.append("text").attr("x", (m.l + w - m.r) / 2).attr("y", h - 4).attr("text-anchor", "middle").text(xLabel);
+      series.forEach(se => {
+        s.append("path").datum(rows).attr("fill", "none").attr("stroke", se.c).attr("stroke-width", 2).attr("stroke-dasharray", se.dash || null)
+          .attr("d", d3.line().x(d => x(d[xKey])).y(d => y(d[se.k])));
+        const last = rows[rows.length - 1];
+        s.append("text").attr("class", "lab").attr("x", w - m.r + 8).attr("y", y(last[se.k]) + 4 + (se.off || 0)).text(se.name + " " + Math.round(last[se.k] * 100) + "%");
+      });
+      const hair = s.append("line").attr("y1", m.t).attr("y2", h - m.b).attr("stroke", "var(--mute)").attr("opacity", 0);
+      s.append("rect").attr("x", m.l).attr("y", m.t).attr("width", w - m.l - m.r).attr("height", h - m.t - m.b).attr("fill", "transparent")
+        .on("pointermove", e => { const xv = Math.round(x.invert(d3.pointer(e)[0])); const d = rows.find(r => r[xKey] === xv) || rows[0];
+          hair.attr("x1", x(d[xKey])).attr("x2", x(d[xKey])).attr("opacity", 0.6);
+          showTip(e, series.map(se => `<b>${Math.round(d[se.k] * 100)}%</b> ${esc(se.name)}`).join("<br>") + `<br>${esc(se_x(d))}`); })
+        .on("pointerleave", () => { hair.attr("opacity", 0); hideTip(); });
+      function se_x(d) { return xKey === "chapter" ? title(d.chapter) : d.removed + " removed"; }
+    };
+    const ob = new ResizeObserver(draw); ob.observe(el);
+  }
+  lineChart("#gchart", D.growth, "chapter", [
+    {k: "giant_share_without_anne", name: "Connected without Anne", c: "var(--s1)"},
+    {k: "share_edges_touching_anne", name: "Ties involving Anne", c: "var(--s2)"}], "Chapter");
+  lineChart("#rchart", D.robustness.slice(0, 16), "removed", [
+    {k: "random", name: "Random removal", c: "var(--s1)"},
+    {k: "targeted", name: "Best-connected first", c: "var(--s2)"}], "Characters removed");
+
+  // ---------- epic comparison bars
+  const A = D.stats.find(s => s.network === "Anne (paragraph)");
+  const nets = [["Anne", A, true], ...Object.entries(D.epics).map(([k, v]) => [k, v, false])];
+  const M = [
+    {t: "Connected (giant component, %)", f: v => v.giant, max: 100, fmt: v => v.toFixed(1) + "%", note: "Every Avonlea character is reachable from every other. Beowulf’s world splits apart."},
+    {t: "Assortativity r", f: v => v.r, min: -0.5, max: 0.1, fmt: v => v.toFixed(2), note: "Negative means hubs link to minor characters. Real social networks are usually positive."},
+    {t: "Clustering ÷ random clustering", f: v => v.C / v.C_rand, max: 60, fmt: v => v.toFixed(1) + "×", note: "All four are far above random. Anne’s excess is smallest because its network is small and dense (⟨k⟩ = 11.9)."},
+    {t: "Path length ÷ random path length", f: v => v.l / v.l_rand, max: 1.4, fmt: v => v.toFixed(2), note: "A value near 1 is the small-world signature."}];
+  $("#metrics").innerHTML = M.map(m => {
+    const lo = m.min || 0, span = m.max - lo, z = (0 - lo) / span * 100;
+    return `<div class="metric"><h3>${m.t}</h3>` + nets.map(([n, v, me]) => {
+      const val = m.f(v), a = (Math.min(val, 0) - lo) / span * 100, b = (Math.max(val, 0) - lo) / span * 100;
+      return `<div class="row${me ? " me" : ""}"><span>${n}</span><div class="track">${lo < 0 ? `<i class="zero" style="left:${z}%"></i>` : ""}<div class="bar" style="margin-left:${a}%;width:${Math.max(0.5, b - a)}%;border-radius:${val < 0 ? "4px 0 0 4px" : "0 4px 4px 0"}"></div></div><span style="text-align:right">${m.fmt(val)}</span></div>`;
+    }).join("") + `<p class="note">${m.note}</p></div>`;
+  }).join("");
+
+  // ---------- simple bar rows
+  const bars = (sel, rows, max) => $(sel).innerHTML = rows.map(r => `<div class="metric"><h3>${r.t}</h3>` + r.items.map(([n, v, me]) =>
+    `<div class="row${me ? " me" : ""}" style="grid-template-columns:150px minmax(0,1fr) 54px"><span>${n}</span><div class="track"><div class="bar" style="width:${v / max * 100}%"></div></div><span style="text-align:right">${Math.round(v * 100)}%</span></div>`).join("") + (r.note ? `<p class="note">${r.note}</p>` : "") + `</div>`).join("");
+  fetchDialogue();
+  function fetchDialogue() {
+    // from out/dialogue_origin.csv
+    bars("#dbars", [{t: "Ties that appear only in paragraphs with quoted speech", items: [["Peripheral pairs", .75, true], ["Middle pairs", .68], ["Core pairs", .29]],
+      note: "Peripheral = one end has 5 or fewer ties (89 ties); middle = 6–15 (263); core = both ends over 15 (87)."}], 1);
+  }
+  const G = D.gender, E = G.edges_FF + G.edges_FM + G.edges_MM, Nn = G.nodes_F + G.nodes_M, P = Nn * (Nn - 1) / 2;
+  bars("#gbars", [
+    {t: "Woman–woman ties", items: [["Observed", G.edges_FF / E, true], ["If ties ignored gender", G.nodes_F * (G.nodes_F - 1) / 2 / P]]},
+    {t: "Woman–man ties", items: [["Observed", G.edges_FM / E, true], ["If ties ignored gender", G.nodes_F * G.nodes_M / P]]},
+    {t: "Man–man ties", items: [["Observed", G.edges_MM / E, true], ["If ties ignored gender", G.nodes_M * (G.nodes_M - 1) / 2 / P]],
+     note: `${G.nodes_F} women and girls, ${G.nodes_M} men and boys; ${E} ties.`}], 0.6);
+
+  // ---------- definitions table
+  const lab = {"Anne (sentence)": "Same sentence", "Anne (paragraph)": "Same paragraph (main)", "Anne (paragraph, weight>=2)": "Same paragraph, 2+ times", "Anne (3-paragraph window)": "Within 3 paragraphs"};
+  $("#defs tbody").innerHTML = D.stats.map(s => `<tr><td>${lab[s.network]}</td><td>${s.N}</td><td>${s.k.toFixed(1)}</td><td>${(s.l / s.l_rand).toFixed(2)}</td><td>${(s.C / s.C_rand).toFixed(1)}×</td><td>${s.giant}%</td><td>${s.r.toFixed(2)}</td></tr>`).join("");
+}).catch(err => { $("#info").textContent = "Could not load graph.json: " + err; });
+}
+</script>
+</body>
+</html>

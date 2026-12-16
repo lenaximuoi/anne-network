@@ -1,0 +1,121 @@
+{
+ "paragraphs": 1799,
+ "mentions": 4030,
+ "characters_found": 75,
+ "characters_in_dictionary": 75,
+ "missing_from_text": [],
+ "nodes_main": 74,
+ "edges_main": 439,
+ "isolates_dropped": [
+  "lily_jones"
+ ],
+ "degree_fit": {
+  "alpha": 1.4,
+  "lambda_exp": 0.088,
+  "R_pl_vs_exp": -6.16,
+  "p_pl_vs_exp": 0.0,
+  "R_trunc_vs_pl": 38.07,
+  "p_trunc_vs_pl": 0.0
+ },
+ "gender": {
+  "nodes_F": 46,
+  "nodes_M": 28,
+  "share_nodes_F": 0.62,
+  "edges_FF": 222,
+  "edges_FM": 184,
+  "edges_MM": 33,
+  "share_edges_FF": 0.51,
+  "share_weight_FF": 0.65,
+  "expected_FF_if_random": 0.38,
+  "gender_assortativity": -0.03,
+  "share_edges_FF_without_anne": 0.48
+ },
+ "communities": [
+  [
+   "Alice Bell",
+   "Anne Shirley",
+   "Bertha Sampson",
+   "Diana Barry",
+   "Flora Jane Spencer",
+   "Jerry Buote",
+   "John Blythe",
+   "John Sadler",
+   "Josephine Barry",
+   "Lucilla Harris",
+   "Marilla Cuthbert",
+   "Matthew Cuthbert",
+   "Miss Rogerson",
+   "Mr. Barry",
+   "Mr. Bell (superintendent)",
+   "Mr. Bentley",
+   "Mrs. Alexander Spencer",
+   "Mrs. Allan",
+   "Mrs. Barry",
+   "Mrs. Bell (superintendent's wife)",
+   "Mrs. Chester Ross",
+   "Mrs. Peter Blewett",
+   "Rachel Lynde",
+   "Robert Spencer",
+   "Thomas Lynde",
+   "William Blair"
+  ],
+  [
+   "Alice Andrews",
+   "Bessie Wright",
+   "Billy Andrews",
+   "Charlie Sloane",
+   "Ella May MacPherson",
+   "Emily Clay",
+   "Emily Gillis",
+   "Frank Stockley",
+   "Gilbert Blythe",
+   "Jane Andrews",
+   "Jimmy Glover",
+   "Josie Pye",
+   "Julia Bell",
+   "Malcolm Andrews",
+   "Miss Stacy",
+   "Moody Spurgeon MacPherson",
+   "Mr. Allan",
+   "Mrs. Evans",
+   "Myrtle Bell",
+   "Ned Wright",
+   "Priscilla Grant",
+   "Rob Wright",
+   "Ruby Gillis",
+   "Stella Maynard",
+   "Tommy Sloane"
+  ],
+  [
+   "Arty Gillis",
+   "Carrie Sloane",
+   "Doctor Blair",
+   "Gertie Pye",
+   "Lizzie Wright",
+   "Mamie Wilson",
+   "Minnie Andrews",
+   "Minnie MacPherson",
+   "Minnie May Barry",
+   "Mr. Phillips",
+   "Prissy Andrews",
+   "Sam Boulter",
+   "Sara Gillis",
+   "Sophia Sloane",
+   "Tillie Boulter",
+   "Young Mary Joe"
+  ],
+  [
+   "Mr. Hammond",
+   "Mrs. Hammond",
+   "Mrs. Thomas"
+  ],
+  [
+   "Harmon Andrews",
+   "Mary Alice Bell"
+  ],
+  [
+   "Bertha Shirley",
+   "Walter Shirley"
+  ]
+ ]
+}

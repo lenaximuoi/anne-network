@@ -1,0 +1,229 @@
+                         tier  edges  mean_dialogue_share  only_in_dialogue
+0  peripheral (min degree<=5)     89                 0.81              0.75
+1               middle (6-15)    263                 0.82              0.68
+2                  core (>15)     87                 0.78              0.29
+{
+ "paragraphs": 1799,
+ "mentions": 4030,
+ "characters_found": 75,
+ "characters_in_dictionary": 75,
+ "missing_from_text": [],
+ "nodes_main": 74,
+ "edges_main": 439,
+ "isolates_dropped": [
+  "lily_jones"
+ ],
+ "degree_fit": {
+  "alpha": 1.4,
+  "lambda_exp": 0.088,
+  "R_pl_vs_exp": -6.16,
+  "p_pl_vs_exp": 0.0,
+  "R_trunc_vs_pl": 38.07,
+  "p_trunc_vs_pl": 0.0
+ },
+ "gender": {
+  "nodes_F": 46,
+  "nodes_M": 28,
+  "share_nodes_F": 0.62,
+  "edges_FF": 222,
+  "edges_FM": 184,
+  "edges_MM": 33,
+  "share_edges_FF": 0.51,
+  "share_weight_FF": 0.65,
+  "expected_FF_if_random": 0.38,
+  "gender_assortativity": -0.03,
+  "share_edges_FF_without_anne": 0.48
+ },
+ "communities": [
+  [
+   "Alice Bell",
+   "Anne Shirley",
+   "Bertha Sampson",
+   "Diana Barry",
+   "Flora Jane Spencer",
+   "Jerry Buote",
+   "John Blythe",
+   "John Sadler",
+   "Josephine Barry",
+   "Lucilla Harris",
+   "Marilla Cuthbert",
+   "Matthew Cuthbert",
+   "Miss Rogerson",
+   "Mr. Barry",
+   "Mr. Bell (superintendent)",
+   "Mr. Bentley",
+   "Mrs. Alexander Spencer",
+   "Mrs. Allan",
+   "Mrs. Barry",
+   "Mrs. Bell (superintendent's wife)",
+   "Mrs. Chester Ross",
+   "Mrs. Peter Blewett",
+   "Rachel Lynde",
+   "Robert Spencer",
+   "Thomas Lynde",
+   "William Blair"
+  ],
+  [
+   "Alice Andrews",
+   "Bessie Wright",
+   "Billy Andrews",
+   "Charlie Sloane",
+   "Ella May MacPherson",
+   "Emily Clay",
+   "Emily Gillis",
+   "Frank Stockley",
+   "Gilbert Blythe",
+   "Jane Andrews",
+   "Jimmy Glover",
+   "Josie Pye",
+   "Julia Bell",
+   "Malcolm Andrews",
+   "Miss Stacy",
+   "Moody Spurgeon MacPherson",
+   "Mr. Allan",
+   "Mrs. Evans",
+   "Myrtle Bell",
+   "Ned Wright",
+   "Priscilla Grant",
+   "Rob Wright",
+   "Ruby Gillis",
+   "Stella Maynard",
+   "Tommy Sloane"
+  ],
+  [
+   "Arty Gillis",
+   "Carrie Sloane",
+   "Doctor Blair",
+   "Gertie Pye",
+   "Lizzie Wright",
+   "Mamie Wilson",
+   "Minnie Andrews",
+   "Minnie MacPherson",
+   "Minnie May Barry",
+   "Mr. Phillips",
+   "Prissy Andrews",
+   "Sam Boulter",
+   "Sara Gillis",
+   "Sophia Sloane",
+   "Tillie Boulter",
+   "Young Mary Joe"
+  ],
+  [
+   "Mr. Hammond",
+   "Mrs. Hammond",
+   "Mrs. Thomas"
+  ],
+  [
+   "Harmon Andrews",
+   "Mary Alice Bell"
+  ],
+  [
+   "Bertha Shirley",
+   "Walter Shirley"
+  ]
+ ]
+}
+                       network   N    E      k     l  l_rand     C  C_rand  l_max  giant     r  transitivity  l_er_mean  l_er_sd  C_er_mean  C_er_sd
+0              Anne (sentence)  50  136   5.44  2.31    2.31  0.57   0.109      4  100.0 -0.35          0.35       2.44     0.03      0.108    0.025
+1             Anne (paragraph)  74  439  11.86  1.95    1.74  0.77   0.160      4  100.0 -0.40          0.43       1.96     0.01      0.163    0.010
+2  Anne (paragraph, weight>=2)  48  191   7.96  1.95    1.87  0.71   0.166      4  100.0 -0.48          0.43       2.05     0.01      0.172    0.019
+3    Anne (3-paragraph window)  75  593  15.81  1.80    1.56  0.83   0.211      3  100.0 -0.44          0.44       1.81     0.00      0.214    0.007
+            network    N      k     l  l_rand     C  C_rand  giant     r
+0  Anne (paragraph)   74  11.86  1.95    1.74  0.77    0.16  100.0 -0.40
+1           Beowulf   74   4.45  2.37    2.88  0.69    0.06   67.5 -0.10
+2              Táin  404   6.10  2.76    3.32  0.82    0.02   98.5 -0.33
+3             Iliad  716   7.40  3.54    3.28  0.57    0.01   98.7 -0.08
+                                                           0
+network                                 without Anne Shirley
+N                                                         73
+E                                                        377
+k                                                      10.33
+l                                                       2.07
+l_rand                                                  1.84
+C                                                       0.69
+C_rand                                                 0.141
+l_max                                                      5
+giant                                                   95.9
+r                                                      -0.34
+transitivity                                            0.44
+components                                                 3
+cut_off       Bertha Sampson; Bertha Shirley; Walter Shirley
+l_er_mean                                               2.05
+l_er_sd                                                 0.01
+C_er_mean                                              0.144
+C_er_sd                                                0.011
+    chapter   N    E  share_edges_touching_anne  giant_share_without_anne     C
+0         1   5    7                       0.00                      1.00  0.77
+1         2   5    7                       0.00                      1.00  0.77
+2         3   7   11                       0.27                      1.00  0.62
+3         4   7   11                       0.27                      1.00  0.62
+4         5  12   23                       0.30                      0.82  0.63
+5         6  14   31                       0.29                      0.85  0.68
+6         7  14   31                       0.29                      0.85  0.68
+7         8  16   33                       0.27                      0.87  0.58
+8         9  16   34                       0.29                      0.87  0.59
+9        10  16   34                       0.29                      0.87  0.59
+10       11  19   44                       0.30                      0.89  0.63
+11       12  19   48                       0.31                      0.89  0.72
+12       13  21   55                       0.29                      0.90  0.73
+13       14  24   63                       0.25                      0.91  0.77
+14       15  38  143                       0.21                      0.95  0.80
+15       16  43  191                       0.18                      0.95  0.80
+16       17  45  203                       0.18                      0.95  0.79
+17       18  47  232                       0.17                      0.96  0.78
+18       19  49  240                       0.17                      0.96  0.78
+19       20  50  250                       0.17                      0.96  0.78
+20       21  53  281                       0.16                      0.96  0.78
+21       22  54  290                       0.16                      0.96  0.78
+22       23  54  305                       0.15                      0.96  0.78
+23       24  54  307                       0.15                      0.96  0.78
+24       25  57  317                       0.15                      0.96  0.76
+25       26  61  351                       0.14                      0.97  0.77
+26       27  61  351                       0.14                      0.97  0.77
+27       28  61  356                       0.14                      0.97  0.77
+28       29  61  364                       0.14                      0.97  0.77
+29       30  62  387                       0.13                      0.97  0.77
+30       31  62  391                       0.13                      0.97  0.77
+31       32  64  402                       0.13                      0.97  0.78
+32       33  67  411                       0.14                      0.95  0.77
+33       34  69  419                       0.14                      0.96  0.77
+34       35  72  433                       0.14                      0.96  0.78
+35       36  72  435                       0.14                      0.96  0.78
+36       37  73  436                       0.14                      0.96  0.77
+37       38  74  439                       0.14                      0.96  0.77
+   removed  targeted  random
+0        0     1.000   1.000
+1        1     0.946   0.986
+2        2     0.919   0.971
+3        3     0.878   0.956
+4        4     0.838   0.941
+5        5     0.811   0.927
+6        6     0.770   0.912
+7        7     0.757   0.897
+               id coded  she  he pronoun_guess  agree
+8         gilbert     M   12  10             F  False
+11          josie     F    1   3             M  False
+0          rachel     F   29   3             F   True
+1         matthew     M   64  65             M   True
+2         marilla     F  149  45             F   True
+3     mrs_spencer     F   26   4             F   True
+4           diana     F   32   3             F   True
+5            anne     F  266  35             F   True
+6      lily_jones     F    4   0             F   True
+7   miss_rogerson     F    8   1             F   True
+             id                       name gender           group  degree  strength  betweenness  eigenvector  mentions
+2          anne               Anne Shirley      F    Green Gables      62      1170        0.335        0.606      1193
+10        diana                Diana Barry      F    Barry family      47       566        0.111        0.353       413
+30      marilla           Marilla Cuthbert      F    Green Gables      45       857        0.136        0.550       859
+64         ruby                Ruby Gillis      F          School      42       260        0.073        0.110        84
+19         jane               Jane Andrews      F          School      35       229        0.041        0.110        91
+61       rachel               Rachel Lynde      F  Avonlea adults      33       312        0.048        0.223       219
+18      gilbert             Gilbert Blythe      M          School      30       187        0.027        0.114       124
+25        josie                  Josie Pye      F          School      30       169        0.030        0.075        73
+33      matthew           Matthew Cuthbert      M    Green Gables      28       370        0.061        0.297       367
+9       charlie             Charlie Sloane      M          School      25        88        0.011        0.031        18
+47  mr_phillips               Mr. Phillips      M          School      25       109        0.010        0.057        45
+39   miss_stacy                 Miss Stacy      F          School      23       131        0.009        0.071        63
+60       prissy             Prissy Andrews      F          School      20        57        0.004        0.025        18
+48    mrs_allan                 Mrs. Allan      F          Church      17       118        0.003        0.080        64
+40        moody  Moody Spurgeon MacPherson      M          School      15        61        0.002        0.018        20
